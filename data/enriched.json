@@ -1,1304 +1,11 @@
 {
   "meta": {
     "date": "2026-12-10",
-    "generatedAt": "2026-12-10T00:04:28.657525+03:00",
-    "scanned": 89,
-    "elapsedSeconds": 250.4
+    "generatedAt": "2026-12-10T03:05:27.669390+03:00",
+    "scanned": 85,
+    "elapsedSeconds": 301.1
   },
   "matches": [
-    {
-      "id": "39959028",
-      "league": "Football / Chile / Primera B",
-      "home": "CD Antofagasta",
-      "away": "San Luis de Quillota",
-      "time": "02:00",
-      "odds": {
-        "home": 1.95,
-        "draw": 3.36,
-        "away": 3.7
-      },
-      "markets": {
-        "1x2": {
-          "home": 1.95,
-          "draw": 3.36,
-          "away": 3.7
-        },
-        "dc": {
-          "home_draw": 1.26,
-          "draw_away": 1.71,
-          "home_away": 1.3
-        },
-        "btts": {
-          "yes": 1.78,
-          "no": 1.9
-        },
-        "total_goals": {
-          "0.5": {
-            "over": 1.04,
-            "under": 8.44
-          },
-          "1.5": {
-            "over": 1.29,
-            "under": 3.28
-          },
-          "2.5": {
-            "over": 1.94,
-            "under": 1.77
-          },
-          "3.5": {
-            "over": 3.33,
-            "under": 1.28
-          },
-          "4.5": {
-            "over": 6.31,
-            "under": 1.09
-          },
-          "5.5": {
-            "over": 11.71,
-            "under": 1.01
-          }
-        },
-        "home_goals": {
-          "0.5": {
-            "over": 1.22,
-            "under": 3.89
-          },
-          "1.5": {
-            "over": 2.02,
-            "under": 1.71
-          },
-          "2.5": {
-            "over": 4.09,
-            "under": 1.2
-          }
-        },
-        "away_goals": {
-          "0.5": {
-            "over": 1.45,
-            "under": 2.55
-          },
-          "1.5": {
-            "over": 3.1,
-            "under": 1.32
-          },
-          "2.5": {
-            "over": 7.39,
-            "under": 1.06
-          }
-        },
-        "result_total": {
-          "1.5": {
-            "home_over": 2.35,
-            "draw_over": 4.32,
-            "away_over": 4.8,
-            "home_under": 7.3,
-            "draw_under": 9.61,
-            "away_under": 10.57
-          },
-          "2.5": {
-            "home_over": 3.07,
-            "draw_over": 12.48,
-            "away_over": 6.14,
-            "home_under": 4.22,
-            "draw_under": 3.94,
-            "away_under": 7.1
-          },
-          "3.5": {
-            "home_over": 5.77,
-            "draw_over": 12.5,
-            "away_over": 13.46,
-            "home_under": 2.55,
-            "draw_under": 3.94,
-            "away_under": 4.42
-          }
-        },
-        "dc_btts": {
-          "home_draw_yes": 2.19,
-          "home_draw_no": 2.48,
-          "home_away_yes": 2.7,
-          "home_away_no": 2.2,
-          "draw_away_yes": 2.8,
-          "draw_away_no": 3.9
-        },
-        "x1x2_btts": {
-          "home_yes": 3.71,
-          "home_no": 2.92,
-          "away_yes": 6.49,
-          "away_no": 5.75,
-          "draw_yes": 3.99,
-          "draw_no": 9.09
-        }
-      },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
-      "home_stats": {
-        "name": "CD Antofagasta",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "D",
-          "W"
-        ],
-        "goals_scored": [
-          1,
-          2,
-          2,
-          1,
-          3
-        ],
-        "goals_conceded": [
-          0,
-          1,
-          0,
-          1,
-          2
-        ],
-        "recent_results": [
-          {
-            "ts": 1796599800,
-            "match_id": "2Zx43vi4",
-            "opponent": "San Marcos de Arica",
-            "opponent_id": "hSKmWrtQ",
-            "home_away": "H",
-            "score": [
-              1,
-              0
-            ]
-          },
-          {
-            "ts": 1796257800,
-            "match_id": "f9Ze50Mi",
-            "opponent": "San Marcos de Arica",
-            "opponent_id": "hSKmWrtQ",
-            "home_away": "A",
-            "score": [
-              2,
-              1
-            ]
-          },
-          {
-            "ts": 1795820400,
-            "match_id": "prvjf7K0",
-            "opponent": "Copiapo",
-            "opponent_id": "hxNnWi6H",
-            "home_away": "H",
-            "score": [
-              2,
-              0
-            ]
-          },
-          {
-            "ts": 1795305600,
-            "match_id": "xIzrdTkl",
-            "opponent": "Copiapo",
-            "opponent_id": "hxNnWi6H",
-            "home_away": "A",
-            "score": [
-              1,
-              1
-            ]
-          },
-          {
-            "ts": 1794776400,
-            "match_id": "tpRpd6IP",
-            "opponent": "Magallanes",
-            "opponent_id": "hhzzduQ7",
-            "home_away": "A",
-            "score": [
-              3,
-              2
-            ]
-          }
-        ],
-        "league_position": null,
-        "total_teams_in_league": null,
-        "opposition_position": null
-      },
-      "away_stats": {
-        "name": "San Luis de Quillota",
-        "form": [
-          "D",
-          "W",
-          "L",
-          "W",
-          "D"
-        ],
-        "goals_scored": [
-          1,
-          3,
-          0,
-          1,
-          1
-        ],
-        "goals_conceded": [
-          1,
-          2,
-          1,
-          0,
-          1
-        ],
-        "recent_results": [
-          {
-            "ts": 1796599800,
-            "match_id": "S2sAscUp",
-            "opponent": "Recoleta",
-            "opponent_id": "jc0w1RUn",
-            "home_away": "H",
-            "score": [
-              1,
-              1
-            ]
-          },
-          {
-            "ts": 1796248800,
-            "match_id": "dGKx05pC",
-            "opponent": "Recoleta",
-            "opponent_id": "jc0w1RUn",
-            "home_away": "A",
-            "score": [
-              3,
-              2
-            ]
-          },
-          {
-            "ts": 1795296600,
-            "match_id": "SGUqJC9j",
-            "opponent": "Cobreloa",
-            "opponent_id": "KhQZzyw6",
-            "home_away": "A",
-            "score": [
-              0,
-              1
-            ]
-          },
-          {
-            "ts": 1794776400,
-            "match_id": "YeLOlOAa",
-            "opponent": "San Marcos de Arica",
-            "opponent_id": "hSKmWrtQ",
-            "home_away": "A",
-            "score": [
-              1,
-              0
-            ]
-          },
-          {
-            "ts": 1792873800,
-            "match_id": "4bQ4aK7K",
-            "opponent": "Recoleta",
-            "opponent_id": "jc0w1RUn",
-            "home_away": "H",
-            "score": [
-              1,
-              1
-            ]
-          }
-        ],
-        "league_position": null,
-        "total_teams_in_league": null,
-        "opposition_position": null
-      },
-      "h2h": {
-        "matches": [
-          {
-            "home": "San Luis de Quillota",
-            "away": "CD Antofagasta",
-            "score": [
-              2,
-              1
-            ],
-            "ts": 1789506000
-          },
-          {
-            "home": "CD Antofagasta",
-            "away": "San Luis de Quillota",
-            "score": [
-              3,
-              1
-            ],
-            "ts": 1778430600
-          }
-        ]
-      },
-      "source": "betpawa",
-      "total_teams_in_league": null
-    },
-    {
-      "id": "39643511",
-      "league": "Football / Brazil / Gaucho, Women",
-      "home": "SC Internacional RS Women",
-      "away": "Gremio FB Porto Alegrense RS Women",
-      "time": "02:00",
-      "odds": {
-        "home": 2.52,
-        "draw": 3.09,
-        "away": 2.71
-      },
-      "markets": {
-        "1x2": {
-          "home": 2.52,
-          "draw": 3.09,
-          "away": 2.71
-        },
-        "dc": {
-          "home_draw": 1.39,
-          "draw_away": 1.45,
-          "home_away": 1.32
-        },
-        "btts": {
-          "yes": 1.79,
-          "no": 1.85
-        },
-        "total_goals": {
-          "0.5": {
-            "over": 1.04,
-            "under": 7.61
-          },
-          "1.5": {
-            "over": 1.32,
-            "under": 3.01
-          },
-          "2.5": {
-            "over": 2.06,
-            "under": 1.65
-          },
-          "3.5": {
-            "over": 3.65,
-            "under": 1.23
-          },
-          "4.5": {
-            "over": 7.03,
-            "under": 1.06
-          }
-        },
-        "home_goals": {
-          "0.5": {
-            "over": 1.27,
-            "under": 2.91
-          },
-          "1.5": {
-            "over": 2.39,
-            "under": 1.41
-          },
-          "2.5": {
-            "over": 5.35,
-            "under": 1.06
-          }
-        },
-        "away_goals": {
-          "0.5": {
-            "over": 1.3,
-            "under": 2.77
-          },
-          "1.5": {
-            "over": 2.54,
-            "under": 1.36
-          },
-          "2.5": {
-            "over": 5.76,
-            "under": 1.05
-          }
-        },
-        "result_total": {
-          "1.5": {
-            "home_over": 3.34,
-            "draw_over": 4.29,
-            "away_over": 3.64,
-            "home_under": 8.37,
-            "draw_under": 9.17,
-            "away_under": 8.77
-          },
-          "2.5": {
-            "home_over": 4.4,
-            "draw_over": 13.0,
-            "away_over": 4.8,
-            "home_under": 5.2,
-            "draw_under": 3.75,
-            "away_under": 5.6
-          },
-          "3.5": {
-            "home_over": 9.4,
-            "draw_over": 13.0,
-            "away_over": 10.0,
-            "home_under": 3.2,
-            "draw_under": 3.75,
-            "away_under": 3.45
-          }
-        },
-        "dc_btts": {
-          "home_draw_yes": 2.42,
-          "home_draw_no": 2.85,
-          "home_away_yes": 2.8,
-          "home_away_no": 2.22,
-          "draw_away_yes": 2.49,
-          "draw_away_no": 3.05
-        },
-        "x1x2_btts": {
-          "home_yes": 4.62,
-          "home_no": 3.64,
-          "away_yes": 4.98,
-          "away_no": 3.91,
-          "draw_yes": 3.64,
-          "draw_no": 7.82
-        }
-      },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
-      "home_stats": {
-        "name": "SC Internacional RS Women",
-        "form": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "L"
-        ],
-        "goals_scored": [
-          2,
-          1,
-          1,
-          3,
-          1
-        ],
-        "goals_conceded": [
-          0,
-          2,
-          0,
-          1,
-          2
-        ],
-        "recent_results": [
-          {
-            "ts": 1795370400,
-            "match_id": "",
-            "opponent": "Juventude W",
-            "opponent_id": "riGXKNPA",
-            "home_away": "H",
-            "score": [
-              2,
-              0
-            ]
-          },
-          {
-            "ts": 1795024800,
-            "match_id": "",
-            "opponent": "Juventude W",
-            "opponent_id": "riGXKNPA",
-            "home_away": "A",
-            "score": [
-              1,
-              2
-            ]
-          },
-          {
-            "ts": 1794769200,
-            "match_id": "",
-            "opponent": "Flamengo W",
-            "opponent_id": "b18FMqgM",
-            "home_away": "H",
-            "score": [
-              1,
-              0
-            ]
-          },
-          {
-            "ts": 1794443400,
-            "match_id": "",
-            "opponent": "Flamengo W",
-            "opponent_id": "b18FMqgM",
-            "home_away": "A",
-            "score": [
-              3,
-              1
-            ]
-          },
-          {
-            "ts": 1794146400,
-            "match_id": "",
-            "opponent": "Bragantino W",
-            "opponent_id": "lhPk8MMq",
-            "home_away": "A",
-            "score": [
-              1,
-              2
-            ]
-          }
-        ],
-        "league_position": 2,
-        "total_teams_in_league": 6,
-        "opposition_position": 1
-      },
-      "away_stats": {
-        "name": "Gremio FB Porto Alegrense RS Women",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "D"
-        ],
-        "goals_scored": [
-          5,
-          2,
-          2,
-          6,
-          0
-        ],
-        "goals_conceded": [
-          1,
-          0,
-          1,
-          0,
-          0
-        ],
-        "recent_results": [
-          {
-            "ts": 1795370400,
-            "match_id": "",
-            "opponent": "Brasil de Farroupilha W",
-            "opponent_id": "Asabt76G",
-            "home_away": "H",
-            "score": [
-              5,
-              1
-            ]
-          },
-          {
-            "ts": 1793473200,
-            "match_id": "",
-            "opponent": "Brasil de Farroupilha W",
-            "opponent_id": "Asabt76G",
-            "home_away": "A",
-            "score": [
-              2,
-              0
-            ]
-          },
-          {
-            "ts": 1792864800,
-            "match_id": "",
-            "opponent": "Juventude W",
-            "opponent_id": "riGXKNPA",
-            "home_away": "H",
-            "score": [
-              2,
-              1
-            ]
-          },
-          {
-            "ts": 1792346400,
-            "match_id": "",
-            "opponent": "Flamengo Tenente Portela W",
-            "opponent_id": "EmvU4tLU",
-            "home_away": "A",
-            "score": [
-              6,
-              0
-            ]
-          },
-          {
-            "ts": 1791050400,
-            "match_id": "",
-            "opponent": "Internacional W",
-            "opponent_id": "fHiUlG3I",
-            "home_away": "H",
-            "score": [
-              0,
-              0
-            ]
-          }
-        ],
-        "league_position": 1,
-        "total_teams_in_league": 6,
-        "opposition_position": 1
-      },
-      "h2h": {
-        "matches": [
-          {
-            "home": "Gremio FB Porto Alegrense RS Women",
-            "away": "SC Internacional RS Women",
-            "score": [
-              0,
-              0
-            ],
-            "ts": 1791050400
-          },
-          {
-            "home": "SC Internacional RS Women",
-            "away": "Gremio FB Porto Alegrense RS Women",
-            "score": [
-              1,
-              0
-            ],
-            "ts": 1779917400
-          },
-          {
-            "home": "SC Internacional RS Women",
-            "away": "Gremio FB Porto Alegrense RS Women",
-            "score": [
-              1,
-              2
-            ],
-            "ts": 1774724400
-          },
-          {
-            "home": "SC Internacional RS Women",
-            "away": "Gremio FB Porto Alegrense RS Women",
-            "score": [
-              1,
-              0
-            ],
-            "ts": 1757772000
-          },
-          {
-            "home": "Gremio FB Porto Alegrense RS Women",
-            "away": "SC Internacional RS Women",
-            "score": [
-              4,
-              1
-            ],
-            "ts": 1756058400
-          }
-        ]
-      },
-      "source": "betpawa",
-      "total_teams_in_league": 6
-    },
-    {
-      "id": "39850603",
-      "league": "Football / International / Int. Friendly Games",
-      "home": "Peru",
-      "away": "Panama",
-      "time": "02:00",
-      "odds": {
-        "home": 1.32,
-        "draw": 5.38,
-        "away": 9.57
-      },
-      "markets": {
-        "1x2": {
-          "home": 1.32,
-          "draw": 5.38,
-          "away": 9.57
-        },
-        "dc": {
-          "home_draw": 1.08,
-          "draw_away": 3.15,
-          "home_away": 1.16
-        },
-        "btts": {
-          "yes": 2.33,
-          "no": 1.56
-        },
-        "total_goals": {
-          "0.5": {
-            "over": 1.04,
-            "under": 10.93
-          },
-          "1.5": {
-            "over": 1.28,
-            "under": 3.72
-          },
-          "2.5": {
-            "over": 1.85,
-            "under": 1.96
-          },
-          "3.5": {
-            "over": 3.18,
-            "under": 1.36
-          },
-          "4.5": {
-            "over": 6.13,
-            "under": 1.13
-          },
-          "5.5": {
-            "over": 11.94,
-            "under": 1.03
-          }
-        },
-        "home_goals": {
-          "0.5": {
-            "over": 1.06,
-            "under": 6.36
-          },
-          "1.5": {
-            "over": 1.46,
-            "under": 2.4
-          },
-          "2.5": {
-            "over": 2.5,
-            "under": 1.43
-          },
-          "3.5": {
-            "over": 4.83,
-            "under": 1.12
-          }
-        },
-        "away_goals": {
-          "0.5": {
-            "over": 2.0,
-            "under": 1.67
-          },
-          "1.5": {
-            "over": 6.15,
-            "under": 1.07
-          }
-        },
-        "result_total": {
-          "1.5": {
-            "home_over": 1.52,
-            "draw_over": 7.67,
-            "away_over": 15.34,
-            "home_under": 5.94,
-            "draw_under": 12.46,
-            "away_under": 20.13
-          },
-          "2.5": {
-            "home_over": 1.99,
-            "draw_over": 28.62,
-            "away_over": 20.03,
-            "home_under": 3.0,
-            "draw_under": 5.91,
-            "away_under": 16.22
-          },
-          "3.5": {
-            "home_over": 3.45,
-            "draw_over": 28.72,
-            "away_over": 57.43,
-            "home_under": 1.84,
-            "draw_under": 5.93,
-            "away_under": 10.53
-          },
-          "4.5": {
-            "home_over": 6.51,
-            "draw_over": 96.63,
-            "away_over": 96.63,
-            "home_under": 1.49,
-            "draw_under": 4.97,
-            "away_under": 9.57
-          }
-        },
-        "dc_btts": {
-          "home_draw_yes": 2.55,
-          "home_draw_no": 1.69,
-          "home_away_yes": 3.1,
-          "home_away_no": 1.72,
-          "draw_away_yes": 5.8,
-          "draw_away_no": 7.2
-        }
-      },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
-      "home_stats": {
-        "name": "Peru",
-        "form": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "L"
-        ],
-        "goals_scored": [
-          2,
-          0,
-          0,
-          1,
-          1
-        ],
-        "goals_conceded": [
-          0,
-          2,
-          2,
-          1,
-          4
-        ],
-        "recent_results": [
-          {
-            "ts": 1794618000,
-            "match_id": "vR2sADqJ",
-            "opponent": "Bolivia",
-            "opponent_id": "nXdi7mbc",
-            "home_away": "H",
-            "score": [
-              2,
-              0
-            ]
-          },
-          {
-            "ts": 1791330300,
-            "match_id": "jgKYDBxR",
-            "opponent": "Colombia",
-            "opponent_id": "G02s4PCS",
-            "home_away": "A",
-            "score": [
-              0,
-              2
-            ]
-          },
-          {
-            "ts": 1791050400,
-            "match_id": "SzLubBdE",
-            "opponent": "Canada",
-            "opponent_id": "x4toKORL",
-            "home_away": "A",
-            "score": [
-              0,
-              2
-            ]
-          },
-          {
-            "ts": 1790730000,
-            "match_id": "CrVr5lLa",
-            "opponent": "Mexico",
-            "opponent_id": "O6iHcNkd",
-            "home_away": "A",
-            "score": [
-              1,
-              1
-            ]
-          },
-          {
-            "ts": 1790454600,
-            "match_id": "6PWb16KO",
-            "opponent": "USA",
-            "opponent_id": "fuitL4CF",
-            "home_away": "A",
-            "score": [
-              1,
-              4
-            ]
-          }
-        ],
-        "league_position": null,
-        "total_teams_in_league": null,
-        "opposition_position": null
-      },
-      "away_stats": {
-        "name": "Panama",
-        "form": [
-          "W",
-          "D",
-          "W",
-          "L",
-          "D"
-        ],
-        "goals_scored": [
-          2,
-          0,
-          2,
-          1,
-          1
-        ],
-        "goals_conceded": [
-          0,
-          0,
-          1,
-          2,
-          1
-        ],
-        "recent_results": [
-          {
-            "ts": 1794783600,
-            "match_id": "8ExAHmop",
-            "opponent": "Curacao",
-            "opponent_id": "bLLGpOkQ",
-            "home_away": "H",
-            "score": [
-              2,
-              0
-            ]
-          },
-          {
-            "ts": 1794529800,
-            "match_id": "CrivN9NM",
-            "opponent": "Curacao",
-            "opponent_id": "bLLGpOkQ",
-            "home_away": "A",
-            "score": [
-              0,
-              0
-            ]
-          },
-          {
-            "ts": 1791181800,
-            "match_id": "SWYoZREj",
-            "opponent": "Ecuador",
-            "opponent_id": "8tbm8Tri",
-            "home_away": "A",
-            "score": [
-              2,
-              1
-            ]
-          },
-          {
-            "ts": 1790835000,
-            "match_id": "fyd87sX0",
-            "opponent": "New Zealand",
-            "opponent_id": "rLctHkpU",
-            "home_away": "H",
-            "score": [
-              1,
-              2
-            ]
-          },
-          {
-            "ts": 1790344800,
-            "match_id": "ncPlmlRi",
-            "opponent": "India",
-            "opponent_id": "A1UUGpep",
-            "home_away": "A",
-            "score": [
-              1,
-              1
-            ]
-          }
-        ],
-        "league_position": null,
-        "total_teams_in_league": null,
-        "opposition_position": null
-      },
-      "h2h": null,
-      "source": "betpawa",
-      "total_teams_in_league": null
-    },
-    {
-      "id": "39805999",
-      "league": "Football / Brazil / Paulista, Women",
-      "home": "Red Bull Bragantino SP Women",
-      "away": "Ferroviaria SP Women",
-      "time": "02:30",
-      "odds": {
-        "home": 3.38,
-        "draw": 3.33,
-        "away": 2.07
-      },
-      "markets": {
-        "1x2": {
-          "home": 3.38,
-          "draw": 3.33,
-          "away": 2.07
-        },
-        "dc": {
-          "home_draw": 1.64,
-          "draw_away": 1.29,
-          "home_away": 1.3
-        },
-        "btts": {
-          "yes": 1.81,
-          "no": 1.86
-        },
-        "total_goals": {
-          "0.5": {
-            "over": 1.04,
-            "under": 8.26
-          },
-          "1.5": {
-            "over": 1.31,
-            "under": 3.14
-          },
-          "2.5": {
-            "over": 2.0,
-            "under": 1.72
-          },
-          "3.5": {
-            "over": 3.49,
-            "under": 1.26
-          },
-          "4.5": {
-            "over": 6.7,
-            "under": 1.07
-          }
-        },
-        "home_goals": {
-          "0.5": {
-            "over": 1.43,
-            "under": 2.6
-          },
-          "1.5": {
-            "over": 3.0,
-            "under": 1.34
-          },
-          "2.5": {
-            "over": 7.0,
-            "under": 1.06
-          }
-        },
-        "away_goals": {
-          "0.5": {
-            "over": 1.25,
-            "under": 3.59
-          },
-          "1.5": {
-            "over": 2.15,
-            "under": 1.63
-          },
-          "2.5": {
-            "over": 4.49,
-            "under": 1.17
-          }
-        },
-        "result_total": {
-          "1.5": {
-            "home_over": 4.6,
-            "draw_over": 4.5,
-            "away_over": 2.65,
-            "home_under": 10.0,
-            "draw_under": 9.8,
-            "away_under": 7.6
-          },
-          "2.5": {
-            "home_over": 5.99,
-            "draw_over": 13.97,
-            "away_over": 3.44,
-            "home_under": 6.78,
-            "draw_under": 3.99,
-            "away_under": 4.49
-          },
-          "3.5": {
-            "home_over": 13.0,
-            "draw_over": 14.0,
-            "away_over": 6.8,
-            "home_under": 4.1,
-            "draw_under": 4.0,
-            "away_under": 2.75
-          }
-        },
-        "dc_btts": {
-          "home_draw_yes": 2.75,
-          "home_draw_no": 3.6,
-          "home_away_yes": 2.75,
-          "home_away_no": 2.18,
-          "draw_away_yes": 2.28,
-          "draw_away_no": 2.55
-        },
-        "x1x2_btts": {
-          "home_yes": 6.12,
-          "home_no": 5.19,
-          "away_yes": 3.98,
-          "away_no": 3.06,
-          "draw_yes": 3.98,
-          "draw_no": 8.71
-        }
-      },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
-      "home_stats": {
-        "name": "Red Bull Bragantino SP Women",
-        "form": [
-          "L",
-          "W",
-          "W",
-          "L",
-          "L"
-        ],
-        "goals_scored": [
-          2,
-          2,
-          2,
-          1,
-          2
-        ],
-        "goals_conceded": [
-          3,
-          0,
-          1,
-          3,
-          3
-        ],
-        "recent_results": [
-          {
-            "ts": 1795356000,
-            "match_id": "0dgGWOdT",
-            "opponent": "Corinthians W",
-            "opponent_id": "GM2EGpIu",
-            "home_away": "A",
-            "score": [
-              2,
-              3
-            ]
-          },
-          {
-            "ts": 1794960000,
-            "match_id": "hWk8YpSG",
-            "opponent": "Corinthians W",
-            "opponent_id": "GM2EGpIu",
-            "home_away": "H",
-            "score": [
-              2,
-              0
-            ]
-          },
-          {
-            "ts": 1794146400,
-            "match_id": "OWeDk9BU",
-            "opponent": "Internacional W",
-            "opponent_id": "fHiUlG3I",
-            "home_away": "H",
-            "score": [
-              2,
-              1
-            ]
-          },
-          {
-            "ts": 1793831400,
-            "match_id": "G6h5iVtI",
-            "opponent": "Internacional W",
-            "opponent_id": "fHiUlG3I",
-            "home_away": "A",
-            "score": [
-              1,
-              3
-            ]
-          },
-          {
-            "ts": 1792530000,
-            "match_id": "Sv7E6tH5",
-            "opponent": "Ferroviaria W",
-            "opponent_id": "ObnQqNUk",
-            "home_away": "H",
-            "score": [
-              2,
-              3
-            ]
-          }
-        ],
-        "league_position": null,
-        "total_teams_in_league": null,
-        "opposition_position": null
-      },
-      "away_stats": {
-        "name": "Ferroviaria SP Women",
-        "form": [
-          "W",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "goals_scored": [
-          3,
-          0,
-          2,
-          0,
-          3
-        ],
-        "goals_conceded": [
-          2,
-          2,
-          2,
-          1,
-          0
-        ],
-        "recent_results": [
-          {
-            "ts": 1792530000,
-            "match_id": "Sv7E6tH5",
-            "opponent": "Bragantino W",
-            "opponent_id": "lhPk8MMq",
-            "home_away": "A",
-            "score": [
-              3,
-              2
-            ]
-          },
-          {
-            "ts": 1791838800,
-            "match_id": "fDg782ng",
-            "opponent": "Bragantino W",
-            "opponent_id": "lhPk8MMq",
-            "home_away": "H",
-            "score": [
-              0,
-              2
-            ]
-          },
-          {
-            "ts": 1788636600,
-            "match_id": "U7ZBkmtB",
-            "opponent": "Flamengo W",
-            "opponent_id": "b18FMqgM",
-            "home_away": "H",
-            "score": [
-              2,
-              2
-            ]
-          },
-          {
-            "ts": 1788031800,
-            "match_id": "MsW3i9Bb",
-            "opponent": "Flamengo W",
-            "opponent_id": "b18FMqgM",
-            "home_away": "A",
-            "score": [
-              0,
-              1
-            ]
-          },
-          {
-            "ts": 1787779800,
-            "match_id": "ITm2rGyg",
-            "opponent": "Sao Paulo W",
-            "opponent_id": "QNUAmMz8",
-            "home_away": "H",
-            "score": [
-              3,
-              0
-            ]
-          }
-        ],
-        "league_position": null,
-        "total_teams_in_league": null,
-        "opposition_position": null
-      },
-      "h2h": {
-        "matches": [
-          {
-            "home": "Red Bull Bragantino SP Women",
-            "away": "Ferroviaria SP Women",
-            "score": [
-              2,
-              3
-            ],
-            "ts": 1792530000
-          },
-          {
-            "home": "Ferroviaria SP Women",
-            "away": "Red Bull Bragantino SP Women",
-            "score": [
-              0,
-              2
-            ],
-            "ts": 1791838800
-          },
-          {
-            "home": "Red Bull Bragantino SP Women",
-            "away": "Ferroviaria SP Women",
-            "score": [
-              0,
-              0
-            ],
-            "ts": 1786572000
-          },
-          {
-            "home": "Red Bull Bragantino SP Women",
-            "away": "Ferroviaria SP Women",
-            "score": [
-              2,
-              0
-            ],
-            "ts": 1771185600
-          },
-          {
-            "home": "Red Bull Bragantino SP Women",
-            "away": "Ferroviaria SP Women",
-            "score": [
-              0,
-              3
-            ],
-            "ts": 1762696800
-          }
-        ]
-      },
-      "source": "betpawa",
-      "total_teams_in_league": null
-    },
     {
       "id": "39849325",
       "league": "Football / Colombia / Primera A, Apertura",
@@ -1306,24 +13,24 @@
       "away": "CD Once Caldas",
       "time": "03:30",
       "odds": {
-        "home": 1.75,
-        "draw": 3.74,
-        "away": 4.52
+        "home": 1.79,
+        "draw": 3.73,
+        "away": 4.32
       },
       "markets": {
         "1x2": {
-          "home": 1.75,
-          "draw": 3.74,
-          "away": 4.52
+          "home": 1.79,
+          "draw": 3.73,
+          "away": 4.32
         },
         "dc": {
-          "home_draw": 1.2,
-          "draw_away": 1.91,
+          "home_draw": 1.21,
+          "draw_away": 1.88,
           "home_away": 1.26
         },
         "btts": {
-          "yes": 1.79,
-          "no": 1.91
+          "yes": 1.78,
+          "no": 1.93
         },
         "total_goals": {
           "0.5": {
@@ -1347,82 +54,82 @@
             "under": 1.12
           },
           "5.5": {
-            "over": 10.92,
-            "under": 1.03
+            "over": 10.0,
+            "under": 1.04
           }
         },
         "home_goals": {
           "0.5": {
             "over": 1.15,
-            "under": 4.41
+            "under": 4.33
           },
           "1.5": {
-            "over": 1.78,
-            "under": 1.86
+            "over": 1.79,
+            "under": 1.85
           },
           "2.5": {
-            "over": 3.34,
-            "under": 1.25
+            "over": 3.43,
+            "under": 1.24
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.48,
-            "under": 2.35
+            "over": 1.46,
+            "under": 2.4
           },
           "1.5": {
-            "over": 3.29,
+            "over": 3.23,
             "under": 1.26
           },
           "2.5": {
-            "over": 7.84,
+            "over": 7.66,
             "under": 1.03
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 2.08,
-            "draw_over": 4.78,
-            "away_over": 5.98,
-            "home_under": 7.57,
-            "draw_under": 11.95,
-            "away_under": 12.95
+            "home_over": 2.12,
+            "draw_over": 4.69,
+            "away_over": 5.78,
+            "home_under": 7.58,
+            "draw_under": 11.96,
+            "away_under": 12.96
           },
           "2.5": {
             "home_over": 2.7,
             "draw_over": 14.0,
-            "away_over": 7.6,
-            "home_under": 4.1,
+            "away_over": 7.2,
+            "home_under": 4.2,
             "draw_under": 4.5,
-            "away_under": 9.0
+            "away_under": 8.8
           },
           "3.5": {
-            "home_over": 4.8,
-            "draw_over": 14.0,
-            "away_over": 17.0,
-            "home_under": 2.46,
-            "draw_under": 4.5,
-            "away_under": 5.4
+            "home_over": 4.88,
+            "draw_over": 13.94,
+            "away_over": 15.94,
+            "home_under": 2.49,
+            "draw_under": 4.48,
+            "away_under": 5.38
           }
         },
         "dc_btts": {
           "home_draw_yes": 2.11,
-          "home_draw_no": 2.33,
+          "home_draw_no": 2.37,
           "home_away_yes": 2.55,
-          "home_away_no": 2.15,
-          "draw_away_yes": 3.05,
-          "draw_away_no": 4.7
+          "home_away_no": 2.16,
+          "draw_away_yes": 3.0,
+          "draw_away_no": 4.6
         },
         "x1x2_btts": {
-          "home_yes": 3.5,
-          "home_no": 2.8,
-          "away_yes": 8.2,
-          "away_no": 7.6,
+          "home_yes": 3.55,
+          "home_no": 2.85,
+          "away_yes": 7.8,
+          "away_no": 7.4,
           "draw_yes": 4.6,
           "draw_no": 11.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Atletico Nacional",
         "form": [
@@ -1650,123 +357,123 @@
       "away": "Independiente Medellin",
       "time": "03:30",
       "odds": {
-        "home": 2.03,
+        "home": 1.99,
         "draw": 3.63,
-        "away": 3.43
+        "away": 3.53
       },
       "markets": {
         "1x2": {
-          "home": 2.03,
+          "home": 1.99,
           "draw": 3.63,
-          "away": 3.43
+          "away": 3.53
         },
         "dc": {
-          "home_draw": 1.29,
-          "draw_away": 1.69,
-          "home_away": 1.28
+          "home_draw": 1.28,
+          "draw_away": 1.71,
+          "home_away": 1.27
         },
         "btts": {
-          "yes": 1.59,
-          "no": 2.22
+          "yes": 1.56,
+          "no": 2.27
         },
         "total_goals": {
           "0.5": {
-            "over": 1.04,
-            "under": 10.0
+            "over": 1.03,
+            "under": 11.0
           },
           "1.5": {
-            "over": 1.22,
-            "under": 4.19
+            "over": 1.2,
+            "under": 4.4
           },
           "2.5": {
-            "over": 1.7,
-            "under": 2.12
+            "over": 1.66,
+            "under": 2.19
           },
           "3.5": {
-            "over": 2.7,
-            "under": 1.45
+            "over": 2.59,
+            "under": 1.48
           },
           "4.5": {
-            "over": 4.89,
-            "under": 1.17
+            "over": 4.59,
+            "under": 1.19
           },
           "5.5": {
-            "over": 8.78,
+            "over": 8.2,
             "under": 1.06
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.15,
-            "under": 4.33
+            "over": 1.14,
+            "under": 4.51
           },
           "1.5": {
-            "over": 1.81,
-            "under": 1.83
+            "over": 1.76,
+            "under": 1.88
           },
           "2.5": {
-            "over": 3.49,
-            "under": 1.23
+            "over": 3.32,
+            "under": 1.25
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.31,
-            "under": 2.99
+            "over": 1.3,
+            "under": 3.04
           },
           "1.5": {
-            "over": 2.5,
-            "under": 1.43
+            "over": 2.46,
+            "under": 1.44
           },
           "2.5": {
-            "over": 5.7,
-            "under": 1.08
+            "over": 5.5,
+            "under": 1.09
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 2.35,
-            "draw_over": 4.3,
-            "away_over": 4.1,
-            "home_under": 9.8,
-            "draw_under": 14.0,
-            "away_under": 13.0
+            "home_over": 2.27,
+            "draw_over": 4.2,
+            "away_over": 4.2,
+            "home_under": 10.0,
+            "draw_under": 15.0,
+            "away_under": 14.0
           },
           "2.5": {
-            "home_over": 2.9,
-            "draw_over": 10.0,
-            "away_over": 5.2,
-            "home_under": 5.4,
-            "draw_under": 4.8,
-            "away_under": 8.4
+            "home_over": 2.75,
+            "draw_over": 9.98,
+            "away_over": 5.19,
+            "home_under": 5.59,
+            "draw_under": 4.99,
+            "away_under": 8.79
           },
           "3.5": {
-            "home_over": 5.0,
-            "draw_over": 10.0,
-            "away_over": 10.0,
-            "home_under": 3.0,
-            "draw_under": 4.8,
-            "away_under": 4.7
+            "home_over": 4.69,
+            "draw_over": 9.97,
+            "away_over": 9.77,
+            "home_under": 3.04,
+            "draw_under": 4.99,
+            "away_under": 4.89
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.01,
+          "home_draw_yes": 1.97,
           "home_draw_no": 3.0,
-          "home_away_yes": 2.27,
-          "home_away_no": 2.46,
-          "draw_away_yes": 2.5,
-          "draw_away_no": 4.5
+          "home_away_yes": 2.22,
+          "home_away_no": 2.5,
+          "draw_away_yes": 2.49,
+          "draw_away_no": 4.8
         },
         "x1x2_btts": {
-          "home_yes": 3.54,
-          "home_no": 3.69,
-          "away_yes": 5.59,
-          "away_no": 6.59,
-          "draw_yes": 4.09,
-          "draw_no": 13.97
+          "home_yes": 3.4,
+          "home_no": 3.7,
+          "away_yes": 5.6,
+          "away_no": 7.0,
+          "draw_yes": 4.1,
+          "draw_no": 14.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Independiente Santa Fe",
         "form": [
@@ -2092,7 +799,7 @@
           "draw_no": 12.88
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Club Leon U21",
         "form": [
@@ -2302,119 +1009,119 @@
       "away": "Deportivo Saprissa San Jose",
       "time": "05:00",
       "odds": {
-        "home": 2.66,
-        "draw": 3.19,
-        "away": 2.56
+        "home": 2.84,
+        "draw": 3.04,
+        "away": 2.51
       },
       "markets": {
         "1x2": {
-          "home": 2.66,
-          "draw": 3.19,
-          "away": 2.56
+          "home": 2.84,
+          "draw": 3.04,
+          "away": 2.51
         },
         "dc": {
-          "home_draw": 1.44,
-          "draw_away": 1.42,
-          "home_away": 1.33
+          "home_draw": 1.46,
+          "draw_away": 1.38,
+          "home_away": 1.35
         },
         "btts": {
-          "yes": 1.86,
-          "no": 1.81
+          "yes": 1.96,
+          "no": 1.72
         },
         "total_goals": {
           "0.5": {
-            "over": 1.06,
-            "under": 7.44
+            "over": 1.07,
+            "under": 6.7
           },
           "1.5": {
-            "over": 1.36,
-            "under": 2.89
+            "over": 1.42,
+            "under": 2.65
           },
           "2.5": {
-            "over": 2.15,
-            "under": 1.63
+            "over": 2.32,
+            "under": 1.54
           },
           "3.5": {
-            "over": 3.88,
-            "under": 1.22
+            "over": 4.32,
+            "under": 1.18
           },
           "4.5": {
-            "over": 7.68,
-            "under": 1.05
+            "over": 8.61,
+            "under": 1.04
           }
         },
         "home_goals": {
+          "0.5": {
+            "over": 1.42,
+            "under": 2.65
+          },
+          "1.5": {
+            "over": 2.95,
+            "under": 1.35
+          },
+          "2.5": {
+            "over": 6.98,
+            "under": 1.07
+          }
+        },
+        "away_goals": {
           "0.5": {
             "over": 1.37,
             "under": 2.85
           },
           "1.5": {
             "over": 2.7,
-            "under": 1.41
+            "under": 1.4
           },
           "2.5": {
             "over": 6.19,
             "under": 1.09
           }
         },
-        "away_goals": {
-          "0.5": {
-            "over": 1.35,
-            "under": 2.95
-          },
-          "1.5": {
-            "over": 2.6,
-            "under": 1.43
-          },
-          "2.5": {
-            "over": 5.98,
-            "under": 1.1
-          }
-        },
         "result_total": {
           "1.5": {
-            "home_over": 3.49,
-            "draw_over": 4.21,
-            "away_over": 3.35,
-            "home_under": 7.84,
-            "draw_under": 8.42,
-            "away_under": 7.65
+            "home_over": 3.86,
+            "draw_over": 4.34,
+            "away_over": 3.37,
+            "home_under": 7.52,
+            "draw_under": 7.33,
+            "away_under": 6.94
           },
           "2.5": {
-            "home_over": 4.62,
-            "draw_over": 13.49,
-            "away_over": 4.43,
-            "home_under": 5.01,
-            "draw_under": 3.61,
-            "away_under": 4.82
+            "home_over": 5.18,
+            "draw_over": 15.35,
+            "away_over": 4.61,
+            "home_under": 4.99,
+            "draw_under": 3.36,
+            "away_under": 4.41
           },
           "3.5": {
-            "home_over": 10.52,
-            "draw_over": 13.39,
-            "away_over": 9.57,
-            "home_under": 3.16,
-            "draw_under": 3.54,
-            "away_under": 3.06
+            "home_over": 12.48,
+            "draw_over": 15.36,
+            "away_over": 10.56,
+            "home_under": 3.22,
+            "draw_under": 3.31,
+            "away_under": 2.88
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.55,
-          "home_draw_no": 2.9,
-          "home_away_yes": 2.9,
-          "home_away_no": 2.16,
-          "draw_away_yes": 2.5,
-          "draw_away_no": 2.8
+          "home_draw_yes": 2.7,
+          "home_draw_no": 2.8,
+          "home_away_yes": 3.15,
+          "home_away_no": 2.09,
+          "draw_away_yes": 2.6,
+          "draw_away_no": 2.6
         },
         "x1x2_btts": {
-          "home_yes": 5.18,
-          "home_no": 3.89,
-          "away_yes": 5.0,
-          "away_no": 3.7,
-          "draw_yes": 3.98,
-          "draw_no": 7.78
+          "home_yes": 5.91,
+          "home_no": 3.88,
+          "away_yes": 5.36,
+          "away_no": 3.46,
+          "draw_yes": 3.97,
+          "draw_no": 6.84
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Liga Deportiva Alajuelense",
         "form": [
@@ -2594,24 +1301,24 @@
       "away": "CF Monterrey Women",
       "time": "05:07",
       "odds": {
-        "home": 2.84,
-        "draw": 3.47,
-        "away": 2.27
+        "home": 3.03,
+        "draw": 3.51,
+        "away": 2.15
       },
       "markets": {
         "1x2": {
-          "home": 2.84,
-          "draw": 3.47,
-          "away": 2.27
+          "home": 3.03,
+          "draw": 3.51,
+          "away": 2.15
         },
         "dc": {
-          "home_draw": 1.54,
-          "draw_away": 1.38,
-          "home_away": 1.29
+          "home_draw": 1.6,
+          "draw_away": 1.34,
+          "home_away": 1.28
         },
         "btts": {
-          "yes": 1.59,
-          "no": 2.18
+          "yes": 1.6,
+          "no": 2.16
         },
         "total_goals": {
           "0.5": {
@@ -2641,76 +1348,76 @@
         },
         "home_goals": {
           "0.5": {
-            "over": 1.29,
-            "under": 3.29
+            "over": 1.31,
+            "under": 3.15
           },
           "1.5": {
-            "over": 2.34,
-            "under": 1.53
+            "over": 2.44,
+            "under": 1.49
           },
           "2.5": {
-            "over": 5.19,
-            "under": 1.13
+            "over": 5.39,
+            "under": 1.12
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.22,
-            "under": 3.85
+            "over": 1.2,
+            "under": 4.0
           },
           "1.5": {
-            "over": 2.04,
-            "under": 1.69
+            "over": 1.98,
+            "under": 1.74
           },
           "2.5": {
-            "over": 4.19,
-            "under": 1.19
+            "over": 3.95,
+            "under": 1.21
           }
         },
         "result_total": {
           "2.5": {
-            "home_over": 4.11,
-            "draw_over": 10.5,
-            "away_over": 3.25,
-            "home_under": 6.68,
+            "home_over": 4.4,
+            "draw_over": 10.52,
+            "away_over": 3.06,
+            "home_under": 7.07,
             "draw_under": 4.49,
-            "away_under": 5.54
+            "away_under": 5.35
           },
           "3.5": {
-            "home_over": 7.81,
+            "home_over": 8.57,
             "draw_over": 10.48,
-            "away_over": 5.91,
-            "home_under": 3.76,
+            "away_over": 5.52,
+            "home_under": 4.0,
             "draw_under": 4.48,
-            "away_under": 3.14
+            "away_under": 3.0
           },
           "4.5": {
-            "home_over": 12.52,
-            "draw_over": 48.17,
-            "away_over": 9.63,
-            "home_under": 3.18,
-            "draw_under": 3.37,
-            "away_under": 2.6
+            "home_over": 14.36,
+            "draw_over": 47.88,
+            "away_over": 9.0,
+            "home_under": 3.35,
+            "draw_under": 3.35,
+            "away_under": 2.49
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.34,
-          "home_draw_no": 3.9,
-          "home_away_yes": 2.31,
-          "home_away_no": 2.46,
-          "draw_away_yes": 2.14,
-          "draw_away_no": 3.25
+          "home_draw_yes": 2.41,
+          "home_draw_no": 4.1,
+          "home_away_yes": 2.32,
+          "home_away_no": 2.44,
+          "draw_away_yes": 2.1,
+          "draw_away_no": 3.1
         },
         "x1x2_btts": {
-          "home_yes": 4.52,
-          "home_no": 4.98,
-          "away_yes": 3.69,
-          "away_no": 3.87,
+          "home_yes": 4.79,
+          "home_no": 5.35,
+          "away_yes": 3.55,
+          "away_no": 3.64,
           "draw_yes": 3.78,
           "draw_no": 11.98
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "CD Guadalajara Women",
         "form": [
@@ -2994,7 +1701,7 @@
           "draw_away_no": 3.1
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Simal",
         "form": [
@@ -3222,24 +1929,24 @@
       "away": "Persib Bandung",
       "time": "14:30",
       "odds": {
-        "home": 2.27,
-        "draw": 3.25,
-        "away": 2.85
+        "home": 2.25,
+        "draw": 3.35,
+        "away": 2.8
       },
       "markets": {
         "1x2": {
-          "home": 2.27,
-          "draw": 3.25,
-          "away": 2.85
+          "home": 2.25,
+          "draw": 3.35,
+          "away": 2.8
         },
         "dc": {
-          "home_draw": 1.36,
-          "draw_away": 1.53,
-          "home_away": 1.31
+          "home_draw": 1.37,
+          "draw_away": 1.54,
+          "home_away": 1.29
         },
         "btts": {
-          "yes": 1.52,
-          "no": 2.26
+          "yes": 1.53,
+          "no": 2.24
         },
         "total_goals": {
           "0.5": {
@@ -3248,14 +1955,14 @@
           },
           "1.5": {
             "over": 1.19,
-            "under": 4.0
+            "under": 3.95
           },
           "2.5": {
             "over": 1.64,
             "under": 2.08
           },
           "3.5": {
-            "over": 2.5,
+            "over": 2.55,
             "under": 1.44
           },
           "4.5": {
@@ -3269,8 +1976,8 @@
         },
         "home_goals": {
           "1.5": {
-            "over": 1.87,
-            "under": 1.68
+            "over": 1.88,
+            "under": 1.67
           }
         },
         "away_goals": {
@@ -3281,24 +1988,24 @@
         },
         "result_total": {
           "1.5": {
-            "home_over": 2.67,
-            "draw_over": 3.91,
-            "away_over": 3.48,
-            "home_under": 11.44,
-            "draw_under": 14.3,
-            "away_under": 13.35
+            "home_over": 2.66,
+            "draw_over": 4.09,
+            "away_over": 3.43,
+            "home_under": 11.42,
+            "draw_under": 14.27,
+            "away_under": 12.37
           }
         },
         "x1x2_btts": {
-          "home_yes": 3.5,
-          "home_no": 3.95,
-          "away_yes": 4.3,
+          "home_yes": 3.45,
+          "home_no": 3.9,
+          "away_yes": 4.2,
           "away_no": 5.0,
-          "draw_yes": 3.4,
+          "draw_yes": 3.55,
           "draw_no": 12.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Lion City Sailors FC",
         "form": [
@@ -3499,19 +2206,19 @@
       "away": "Reyady Abaseya",
       "time": "14:30",
       "odds": {
-        "home": 2.29,
-        "draw": 3.16,
-        "away": 2.96
+        "home": 2.48,
+        "draw": 3.2,
+        "away": 2.67
       },
       "markets": {
         "1x2": {
-          "home": 2.29,
-          "draw": 3.16,
-          "away": 2.96
+          "home": 2.48,
+          "draw": 3.2,
+          "away": 2.67
         },
         "dc": {
-          "home_draw": 1.34,
-          "draw_away": 1.52,
+          "home_draw": 1.4,
+          "draw_away": 1.44,
           "home_away": 1.31
         },
         "btts": {
@@ -3520,20 +2227,20 @@
         },
         "total_goals": {
           "0.5": {
-            "over": 1.05,
-            "under": 7.37
+            "over": 1.04,
+            "under": 7.61
           },
           "1.5": {
-            "over": 1.34,
-            "under": 2.91
+            "over": 1.35,
+            "under": 2.88
           },
           "2.5": {
             "over": 2.1,
             "under": 1.63
           },
           "3.5": {
-            "over": 3.74,
-            "under": 1.22
+            "over": 3.78,
+            "under": 1.21
           },
           "4.5": {
             "over": 7.37,
@@ -3542,76 +2249,76 @@
         },
         "home_goals": {
           "0.5": {
-            "over": 1.24,
-            "under": 3.06
+            "over": 1.28,
+            "under": 2.87
           },
           "1.5": {
-            "over": 2.31,
-            "under": 1.44
+            "over": 2.48,
+            "under": 1.38
           },
           "2.5": {
-            "over": 5.15,
-            "under": 1.07
+            "over": 5.55,
+            "under": 1.05
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.35,
-            "under": 2.58
+            "over": 1.31,
+            "under": 2.73
           },
           "1.5": {
-            "over": 2.77,
-            "under": 1.3
+            "over": 2.58,
+            "under": 1.35
           },
           "2.5": {
-            "over": 6.51,
-            "under": 1.02
+            "over": 5.92,
+            "under": 1.04
           }
         },
         "result_total": {
+          "1.5": {
+            "home_over": 3.4,
+            "draw_over": 4.49,
+            "away_over": 3.64,
+            "home_under": 7.99,
+            "draw_under": 8.99,
+            "away_under": 8.19
+          },
           "2.5": {
-            "home_over": 4.1,
-            "draw_over": 14.0,
-            "away_over": 5.4,
-            "home_under": 4.6,
-            "draw_under": 3.75,
-            "away_under": 5.8
+            "home_over": 4.5,
+            "draw_over": 15.0,
+            "away_over": 4.8,
+            "home_under": 5.0,
+            "draw_under": 3.8,
+            "away_under": 5.2
           },
           "3.5": {
-            "home_over": 8.6,
-            "draw_over": 14.0,
-            "away_over": 12.0,
-            "home_under": 2.9,
-            "draw_under": 3.75,
-            "away_under": 3.65
-          },
-          "4.5": {
-            "home_over": 15.95,
-            "draw_over": 89.71,
-            "away_over": 21.93,
-            "home_under": 2.54,
-            "draw_under": 3.09,
-            "away_under": 3.19
+            "home_over": 9.78,
+            "draw_over": 13.98,
+            "away_over": 10.98,
+            "home_under": 3.14,
+            "draw_under": 3.79,
+            "away_under": 3.29
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.41,
-          "home_draw_no": 2.65,
-          "home_away_yes": 2.9,
-          "home_away_no": 2.16,
-          "draw_away_yes": 2.65,
-          "draw_away_no": 3.15
+          "home_draw_yes": 2.5,
+          "home_draw_no": 2.8,
+          "home_away_yes": 2.85,
+          "home_away_no": 2.15,
+          "draw_away_yes": 2.55,
+          "draw_away_no": 2.95
         },
         "x1x2_btts": {
-          "home_yes": 4.45,
-          "home_no": 3.2,
-          "away_yes": 5.51,
-          "away_no": 4.18,
-          "draw_yes": 3.82,
-          "draw_no": 7.65
+          "home_yes": 4.82,
+          "home_no": 3.52,
+          "away_yes": 4.99,
+          "away_no": 3.75,
+          "draw_yes": 3.83,
+          "draw_no": 7.67
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Al Akhaa Al Ahli",
         "form": [
@@ -3907,7 +2614,7 @@
           "draw_no": 15.93
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Kerala Blasters FC",
         "form": [
@@ -4184,7 +2891,7 @@
           "draw_no": 8.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AL Rawdhah",
         "form": [
@@ -4366,7 +3073,7 @@
           "draw_no": 8.2
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FK Metalac Gornji Milanovac",
         "form": [
@@ -4643,7 +3350,7 @@
           "draw_no": 9.6
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "RFK Graficar Beograd",
         "form": [
@@ -4835,83 +3542,83 @@
       "away": "Shan United",
       "time": "15:00",
       "odds": {
-        "home": 1.35,
-        "draw": 7.2,
-        "away": 4.6
+        "home": 1.3,
+        "draw": 6.2,
+        "away": 5.8
       },
       "markets": {
         "1x2": {
-          "home": 1.35,
-          "draw": 7.2,
-          "away": 4.6
+          "home": 1.3,
+          "draw": 6.2,
+          "away": 5.8
         },
         "dc": {
-          "home_draw": 1.09,
-          "draw_away": 3.3,
-          "home_away": 1.08
+          "home_draw": 1.12,
+          "draw_away": 2.85,
+          "home_away": 1.11
         },
         "btts": {
-          "yes": 1.45,
-          "no": 2.45
+          "yes": 1.5,
+          "no": 2.31
         },
         "total_goals": {
           "1.5": {
-            "over": 1.05,
-            "under": 7.4
+            "over": 1.06,
+            "under": 6.8
           },
           "2.5": {
-            "over": 1.19,
-            "under": 4.0
+            "over": 1.25,
+            "under": 3.45
           },
           "3.5": {
-            "over": 1.53,
-            "under": 2.28
+            "over": 1.64,
+            "under": 2.08
           },
           "4.5": {
-            "over": 2.15,
-            "under": 1.6
+            "over": 2.4,
+            "under": 1.48
           },
           "5.5": {
-            "over": 3.35,
-            "under": 1.26
+            "over": 3.8,
+            "under": 1.21
           },
           "6.5": {
-            "over": 5.4,
-            "under": 1.11
+            "over": 6.2,
+            "under": 1.08
           }
         },
         "home_goals": {
           "2.5": {
-            "over": 1.51,
-            "under": 2.15
+            "over": 1.6,
+            "under": 1.98
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.35,
-            "under": 2.55
+            "over": 1.4,
+            "under": 2.41
           }
         },
         "result_total": {
-          "3.5": {
-            "home_over": 1.77,
-            "draw_over": 15.25,
-            "away_over": 16.2,
-            "home_under": 3.14,
-            "draw_under": 15.25,
-            "away_under": 13.34
+          "1.5": {
+            "home_over": 1.3,
+            "draw_over": 6.72,
+            "away_over": 9.22,
+            "home_under": 14.41,
+            "draw_under": 38.41,
+            "away_under": 38.41
           }
         },
         "x1x2_btts": {
-          "home_yes": 1.71,
-          "home_no": 2.39,
-          "away_yes": 8.0,
+          "home_yes": 1.85,
+          "home_no": 2.3,
+          "away_yes": 9.2,
           "away_no": 19.0,
-          "draw_yes": 6.8,
-          "draw_no": 45.0
+          "draw_yes": 5.6,
+          "draw_no": 30.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Johor Darul Ta'zim",
         "form": [
@@ -5219,7 +3926,7 @@
           "draw_no": 12.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Persijap Jepara",
         "form": [
@@ -5496,7 +4203,7 @@
           "draw_no": 11.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FK Borac Cacak",
         "form": [
@@ -5805,7 +4512,7 @@
           "draw_no": 6.4
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AL Mosul SC",
         "form": [
@@ -6101,7 +4808,7 @@
           "draw_no": 14.95
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FK Radnicki 1923 Kragujevac",
         "form": [
@@ -6378,7 +5085,7 @@
           "draw_no": 14.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AL Sharq (Sa)",
         "form": [
@@ -6634,7 +5341,7 @@
           "draw_no": 8.8
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AL Washm FC",
         "form": [
@@ -6890,7 +5597,7 @@
           "draw_no": 8.8
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AL Shoulla FC",
         "form": [],
@@ -7112,7 +5819,7 @@
           "draw_no": 11.91
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Abha Club",
         "form": [
@@ -7404,7 +6111,7 @@
           "draw_no": 7.17
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "El Entag El Harby",
         "form": [
@@ -7692,7 +6399,7 @@
           "draw_no": 4.17
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Al Nasr Cairo",
         "form": [
@@ -7984,7 +6691,7 @@
           "draw_no": 4.79
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Haras El Hodood",
         "form": [
@@ -8272,7 +6979,7 @@
           "draw_no": 5.73
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Dayrout",
         "form": [
@@ -8564,7 +7271,7 @@
           "draw_no": 5.89
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Delta United FC",
         "form": [
@@ -8820,7 +7527,7 @@
           "draw_no": 14.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Cong An Ha Noi FC",
         "form": [
@@ -9076,7 +7783,7 @@
           "draw_no": 8.2
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Jerash FC",
         "form": [
@@ -9304,7 +8011,7 @@
           "draw_no": 7.4
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FK Jezero Plav",
         "form": [
@@ -9608,7 +8315,7 @@
           "draw_no": 9.98
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FK Decic Tuzi",
         "form": [
@@ -9944,7 +8651,7 @@
           "draw_no": 4.52
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Avenir S Marsa",
         "form": [
@@ -10261,7 +8968,7 @@
           "draw_no": 13.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Chennaiyin FC",
         "form": [
@@ -10495,7 +9202,7 @@
           }
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Aigle Royal Du Moungo",
         "form": [
@@ -10766,7 +9473,7 @@
           "draw_away_no": 2.9
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Khankendi FK",
         "form": [
@@ -11079,7 +9786,7 @@
           "draw_no": 11.5
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AL Julan",
         "form": [
@@ -11375,7 +10082,7 @@
           "draw_no": 13.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Al-Faisaly FC",
         "form": [
@@ -11593,7 +10300,7 @@
           "draw_no": 12.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Suez Petrojet",
         "form": [
@@ -11919,7 +10626,7 @@
           "draw_no": 7.2
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Asyut Petroleum",
         "form": [
@@ -12130,7 +10837,7 @@
           "2.5": {}
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Qatar U23",
         "form": [
@@ -12442,7 +11149,7 @@
           "draw_no": 9.3
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FC Kairat Almaty",
         "form": [
@@ -12668,7 +11375,7 @@
           }
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Vipers SC",
         "form": [
@@ -12878,123 +11585,123 @@
       "away": "GKS Tychy",
       "time": "20:00",
       "odds": {
-        "home": 3.03,
-        "draw": 3.17,
-        "away": 2.3
+        "home": 2.94,
+        "draw": 3.38,
+        "away": 2.25
       },
       "markets": {
         "1x2": {
-          "home": 3.03,
-          "draw": 3.17,
-          "away": 2.3
+          "home": 2.94,
+          "draw": 3.38,
+          "away": 2.25
         },
         "dc": {
-          "home_draw": 1.53,
-          "draw_away": 1.34,
-          "home_away": 1.33
+          "home_draw": 1.55,
+          "draw_away": 1.36,
+          "home_away": 1.3
         },
         "btts": {
-          "yes": 1.62,
-          "no": 2.12
+          "yes": 1.53,
+          "no": 2.28
         },
         "total_goals": {
           "0.5": {
-            "over": 1.03,
-            "under": 9.04
+            "over": 1.02,
+            "under": 9.83
           },
           "1.5": {
-            "over": 1.24,
-            "under": 3.68
+            "over": 1.19,
+            "under": 4.14
           },
           "2.5": {
-            "over": 1.8,
-            "under": 1.9
+            "over": 1.66,
+            "under": 2.1
           },
           "3.5": {
-            "over": 2.94,
-            "under": 1.35
+            "over": 2.6,
+            "under": 1.44
           },
           "4.5": {
-            "over": 5.51,
-            "under": 1.11
+            "over": 4.69,
+            "under": 1.15
           },
           "5.5": {
-            "over": 9.83,
-            "under": 1.02
+            "over": 8.44,
+            "under": 1.04
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.31,
-            "under": 3.14
+            "over": 1.27,
+            "under": 3.4
           },
           "1.5": {
-            "over": 2.49,
-            "under": 1.47
+            "over": 2.29,
+            "under": 1.55
           },
           "2.5": {
-            "over": 5.6,
-            "under": 1.11
+            "over": 4.99,
+            "under": 1.14
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.23,
-            "under": 3.75
+            "over": 1.2,
+            "under": 4.09
           },
           "1.5": {
-            "over": 2.1,
-            "under": 1.66
+            "over": 1.96,
+            "under": 1.76
           },
           "2.5": {
-            "over": 4.38,
-            "under": 1.17
+            "over": 3.9,
+            "under": 1.21
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 3.8,
-            "draw_over": 3.95,
-            "away_over": 2.8,
-            "home_under": 11.0,
-            "draw_under": 12.0,
-            "away_under": 9.6
+            "home_over": 3.54,
+            "draw_over": 3.99,
+            "away_over": 2.65,
+            "home_under": 12.98,
+            "draw_under": 13.98,
+            "away_under": 10.98
           },
           "2.5": {
-            "home_over": 4.8,
-            "draw_over": 10.0,
-            "away_over": 3.55,
-            "home_under": 7.0,
-            "draw_under": 4.2,
-            "away_under": 5.6
+            "home_over": 4.3,
+            "draw_over": 9.6,
+            "away_over": 3.25,
+            "home_under": 7.6,
+            "draw_under": 4.7,
+            "away_under": 6.2
           },
           "3.5": {
-            "home_over": 9.4,
-            "draw_over": 10.0,
-            "away_over": 6.6,
-            "home_under": 4.1,
-            "draw_under": 4.1,
-            "away_under": 3.25
+            "home_over": 8.0,
+            "draw_over": 9.6,
+            "away_over": 5.6,
+            "home_under": 4.2,
+            "draw_under": 4.7,
+            "away_under": 3.4
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.35,
-          "home_draw_no": 3.75,
-          "home_away_yes": 2.47,
-          "home_away_no": 2.46,
-          "draw_away_yes": 2.12,
-          "draw_away_no": 3.1
+          "home_draw_yes": 2.28,
+          "home_draw_no": 4.2,
+          "home_away_yes": 2.25,
+          "home_away_no": 2.6,
+          "draw_away_yes": 2.04,
+          "draw_away_no": 3.35
         },
         "x1x2_btts": {
-          "home_yes": 5.0,
-          "home_no": 5.0,
-          "away_yes": 3.89,
-          "away_no": 3.79,
-          "draw_yes": 3.56,
-          "draw_no": 10.18
+          "home_yes": 4.51,
+          "home_no": 5.34,
+          "away_yes": 3.54,
+          "away_no": 3.96,
+          "draw_yes": 3.59,
+          "draw_no": 12.89
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Zawisza Bydgoszcz",
         "form": [
@@ -13174,29 +11881,29 @@
       "away": "Extension Gunners",
       "time": "20:00",
       "odds": {
-        "home": 2.21,
-        "draw": 3.14,
-        "away": 2.95
+        "home": 2.35,
+        "draw": 3.1,
+        "away": 2.77
       },
       "markets": {
         "1x2": {
-          "home": 2.21,
-          "draw": 3.14,
-          "away": 2.95
+          "home": 2.35,
+          "draw": 3.1,
+          "away": 2.77
         },
         "dc": {
-          "home_draw": 1.32,
-          "draw_away": 1.5,
+          "home_draw": 1.35,
+          "draw_away": 1.47,
           "home_away": 1.29
         },
         "btts": {
-          "yes": 1.92,
-          "no": 1.7
+          "yes": 1.9,
+          "no": 1.71
         },
         "total_goals": {
           "1.5": {
             "over": 1.37,
-            "under": 2.69
+            "under": 2.7
           },
           "2.5": {
             "over": 2.2,
@@ -13215,40 +11922,40 @@
         },
         "result_total": {
           "1.5": {
-            "home_over": 3.1,
-            "draw_over": 4.7,
-            "away_over": 4.3,
-            "home_under": 6.99,
-            "draw_under": 8.39,
-            "away_under": 8.39
+            "home_over": 3.3,
+            "draw_over": 4.6,
+            "away_over": 4.0,
+            "home_under": 7.2,
+            "draw_under": 8.4,
+            "away_under": 8.0
           },
           "2.5": {
-            "home_over": 4.2,
+            "home_over": 4.5,
             "draw_over": 16.0,
-            "away_over": 5.8,
-            "home_under": 4.3,
-            "draw_under": 3.75,
-            "away_under": 5.6
+            "away_over": 5.4,
+            "home_under": 4.6,
+            "draw_under": 3.7,
+            "away_under": 5.2
           },
           "3.5": {
-            "home_over": 9.2,
-            "draw_over": 16.0,
-            "away_over": 14.0,
-            "home_under": 2.8,
-            "draw_under": 3.7,
-            "away_under": 3.55
+            "home_over": 9.79,
+            "draw_over": 15.98,
+            "away_over": 12.98,
+            "home_under": 2.95,
+            "draw_under": 3.65,
+            "away_under": 3.4
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.5,
-          "home_draw_no": 2.49,
+          "home_draw_yes": 2.55,
+          "home_draw_no": 2.6,
           "home_away_yes": 3.0,
-          "home_away_no": 2.06,
-          "draw_away_yes": 2.8,
-          "draw_away_no": 3.0
+          "home_away_no": 2.09,
+          "draw_away_yes": 2.7,
+          "draw_away_no": 2.9
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Matebele",
         "form": [
@@ -13574,7 +12281,7 @@
           "draw_no": 15.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Diriyah Club",
         "form": [
@@ -13754,44 +12461,44 @@
       "away": "Atalanta BC",
       "time": "20:45",
       "odds": {
-        "home": 5.17,
-        "draw": 4.58,
-        "away": 1.64
+        "home": 5.89,
+        "draw": 4.85,
+        "away": 1.55
       },
       "markets": {
         "1x2": {
-          "home": 5.17,
-          "draw": 4.58,
-          "away": 1.64
+          "home": 5.89,
+          "draw": 4.85,
+          "away": 1.55
         },
         "dc": {
-          "home_draw": 2.24,
-          "draw_away": 1.19,
-          "home_away": 1.23
+          "home_draw": 2.43,
+          "draw_away": 1.16,
+          "home_away": 1.21
         },
         "btts": {
-          "yes": 1.64,
-          "no": 2.28
+          "yes": 1.69,
+          "no": 2.18
         },
         "total_goals": {
           "0.5": {
             "over": 1.03,
-            "under": 14.47
+            "under": 14.64
           },
           "1.5": {
             "over": 1.18,
-            "under": 5.13
+            "under": 5.14
           },
           "2.5": {
             "over": 1.57,
-            "under": 2.47
+            "under": 2.48
           },
           "3.5": {
             "over": 2.4,
             "under": 1.6
           },
           "4.5": {
-            "over": 4.19,
+            "over": 4.18,
             "under": 1.25
           },
           "5.5": {
@@ -13801,96 +12508,96 @@
         },
         "home_goals": {
           "0.5": {
-            "over": 1.45,
-            "under": 2.77
+            "over": 1.51,
+            "under": 2.57
           },
           "1.5": {
-            "over": 3.08,
-            "under": 1.38
+            "over": 3.39,
+            "under": 1.32
           },
           "2.5": {
-            "over": 7.98,
-            "under": 1.08
+            "over": 8.96,
+            "under": 1.07
           },
           "3.5": {
-            "over": 16.59,
+            "over": 17.75,
             "under": 1.01
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.11,
-            "under": 6.58
+            "over": 1.1,
+            "under": 6.99
           },
           "1.5": {
-            "over": 1.56,
-            "under": 2.45
+            "over": 1.51,
+            "under": 2.58
           },
           "2.5": {
-            "over": 2.67,
-            "under": 1.48
+            "over": 2.53,
+            "under": 1.53
           },
           "3.5": {
-            "over": 5.33,
-            "under": 1.16
+            "over": 4.93,
+            "under": 1.18
           },
           "4.5": {
-            "over": 10.94,
-            "under": 1.04
+            "over": 10.07,
+            "under": 1.05
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 5.93,
-            "draw_over": 5.0,
-            "away_over": 1.78,
-            "home_under": 18.84,
-            "draw_under": 18.36,
-            "away_under": 9.85
+            "home_over": 6.85,
+            "draw_over": 5.33,
+            "away_over": 1.68,
+            "home_under": 20.02,
+            "draw_under": 18.45,
+            "away_under": 9.4
           },
           "2.5": {
-            "home_over": 7.22,
-            "draw_over": 11.68,
-            "away_over": 2.13,
-            "home_under": 12.48,
-            "draw_under": 6.04,
-            "away_under": 4.97
+            "home_over": 8.39,
+            "draw_over": 12.83,
+            "away_over": 2.02,
+            "home_under": 13.64,
+            "draw_under": 6.25,
+            "away_under": 4.67
           },
           "3.5": {
-            "home_over": 14.37,
-            "draw_over": 11.75,
-            "away_over": 3.34,
-            "home_under": 6.77,
-            "draw_under": 6.07,
-            "away_under": 2.67
+            "home_over": 17.33,
+            "draw_over": 12.91,
+            "away_over": 3.14,
+            "home_under": 7.5,
+            "draw_under": 6.29,
+            "away_under": 2.54
           },
           "4.5": {
-            "home_over": 21.79,
-            "draw_over": 50.2,
-            "away_over": 5.28,
-            "home_under": 5.78,
-            "draw_under": 4.36,
-            "away_under": 2.07
+            "home_over": 26.28,
+            "draw_over": 57.09,
+            "away_over": 4.99,
+            "home_under": 6.46,
+            "draw_under": 4.57,
+            "away_under": 1.96
           }
         },
         "dc_btts": {
-          "home_draw_yes": 3.24,
-          "home_draw_no": 7.0,
-          "home_away_yes": 2.21,
-          "home_away_no": 2.45,
-          "draw_away_yes": 1.94,
-          "draw_away_no": 2.69
+          "home_draw_yes": 3.56,
+          "home_draw_no": 7.54,
+          "home_away_yes": 2.24,
+          "home_away_no": 2.34,
+          "draw_away_yes": 1.95,
+          "draw_away_no": 2.5
         },
         "x1x2_btts": {
-          "home_yes": 7.95,
-          "home_no": 10.6,
-          "away_yes": 2.87,
-          "away_no": 3.03,
-          "draw_yes": 5.06,
-          "draw_no": 18.61
+          "home_yes": 9.18,
+          "home_no": 11.84,
+          "away_yes": 2.8,
+          "away_no": 2.77,
+          "draw_yes": 5.41,
+          "draw_no": 18.77
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Riga FC",
         "form": [
@@ -14070,29 +12777,29 @@
       "away": "SK Sturm Graz",
       "time": "20:45",
       "odds": {
-        "home": 1.44,
-        "draw": 5.46,
-        "away": 7.15
+        "home": 1.45,
+        "draw": 5.37,
+        "away": 6.83
       },
       "markets": {
         "1x2": {
-          "home": 1.44,
-          "draw": 5.46,
-          "away": 7.15
+          "home": 1.45,
+          "draw": 5.37,
+          "away": 6.83
         },
         "dc": {
-          "home_draw": 1.12,
-          "draw_away": 2.77,
+          "home_draw": 1.13,
+          "draw_away": 2.7,
           "home_away": 1.18
         },
         "btts": {
-          "yes": 1.73,
-          "no": 2.11
+          "yes": 1.72,
+          "no": 2.14
         },
         "total_goals": {
           "0.5": {
             "over": 1.02,
-            "under": 15.57
+            "under": 15.58
           },
           "1.5": {
             "over": 1.17,
@@ -14118,91 +12825,91 @@
         "home_goals": {
           "0.5": {
             "over": 1.08,
-            "under": 7.98
+            "under": 7.86
           },
           "1.5": {
-            "over": 1.42,
-            "under": 2.89
+            "over": 1.43,
+            "under": 2.85
           },
           "2.5": {
-            "over": 2.26,
-            "under": 1.65
+            "over": 2.29,
+            "under": 1.63
           },
           "3.5": {
-            "over": 4.21,
-            "under": 1.23
+            "over": 4.3,
+            "under": 1.22
           },
           "4.5": {
-            "over": 8.48,
+            "over": 8.63,
             "under": 1.07
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.58,
-            "under": 2.4
+            "over": 1.56,
+            "under": 2.45
           },
           "1.5": {
-            "over": 3.74,
-            "under": 1.28
+            "over": 3.62,
+            "under": 1.29
           },
           "2.5": {
-            "over": 10.15,
-            "under": 1.05
+            "over": 9.72,
+            "under": 1.06
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 1.53,
-            "draw_over": 5.91,
-            "away_over": 8.31,
-            "home_under": 9.41,
-            "draw_under": 20.27,
-            "away_under": 23.28
+            "home_over": 1.56,
+            "draw_over": 5.79,
+            "away_over": 7.89,
+            "home_under": 9.51,
+            "draw_under": 20.31,
+            "away_under": 22.74
           },
           "2.5": {
-            "home_over": 1.83,
-            "draw_over": 14.3,
-            "away_over": 10.18,
-            "home_under": 4.53,
-            "draw_under": 6.94,
-            "away_under": 16.33
+            "home_over": 1.86,
+            "draw_over": 13.87,
+            "away_over": 9.64,
+            "home_under": 4.6,
+            "draw_under": 6.88,
+            "away_under": 15.82
           },
           "3.5": {
-            "home_over": 2.77,
-            "draw_over": 14.46,
-            "away_over": 21.63,
-            "home_under": 2.44,
-            "draw_under": 7.01,
-            "away_under": 8.98
+            "home_over": 2.81,
+            "draw_over": 14.02,
+            "away_over": 20.22,
+            "home_under": 2.48,
+            "draw_under": 6.94,
+            "away_under": 8.65
           },
           "4.5": {
-            "home_over": 4.34,
-            "draw_over": 63.86,
-            "away_over": 32.27,
-            "home_under": 1.86,
-            "draw_under": 5.09,
-            "away_under": 7.8
+            "home_over": 4.39,
+            "draw_over": 61.2,
+            "away_over": 30.22,
+            "home_under": 1.88,
+            "draw_under": 5.03,
+            "away_under": 7.5
           }
         },
         "dc_btts": {
-          "home_draw_yes": 1.94,
-          "home_draw_no": 2.32,
-          "home_away_yes": 2.23,
-          "home_away_no": 2.23,
-          "draw_away_yes": 4.09,
-          "draw_away_no": 8.89
+          "home_draw_yes": 1.93,
+          "home_draw_no": 2.37,
+          "home_away_yes": 2.21,
+          "home_away_no": 2.26,
+          "draw_away_yes": 3.97,
+          "draw_away_no": 8.7
         },
         "x1x2_btts": {
           "home_yes": 2.64,
-          "home_no": 2.51,
-          "away_yes": 11.03,
-          "away_no": 14.47,
-          "draw_yes": 6.04,
-          "draw_no": 20.81
+          "home_no": 2.58,
+          "away_yes": 10.49,
+          "away_no": 13.95,
+          "draw_yes": 5.93,
+          "draw_no": 20.86
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AZ Alkmaar",
         "form": [
@@ -14514,7 +13221,7 @@
           "draw_no": 19.33
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Trabzonspor",
         "form": [
@@ -14695,23 +13402,23 @@
       "time": "20:45",
       "odds": {
         "home": 1.22,
-        "draw": 7.35,
-        "away": 14.84
+        "draw": 7.5,
+        "away": 15.45
       },
       "markets": {
         "1x2": {
           "home": 1.22,
-          "draw": 7.35,
-          "away": 14.84
+          "draw": 7.5,
+          "away": 15.45
         },
         "dc": {
           "home_draw": 1.05,
-          "draw_away": 4.04,
+          "draw_away": 4.11,
           "home_away": 1.11
         },
         "btts": {
-          "yes": 2.54,
-          "no": 1.52
+          "yes": 2.59,
+          "no": 1.5
         },
         "total_goals": {
           "0.5": {
@@ -14742,87 +13449,87 @@
         "home_goals": {
           "0.5": {
             "over": 1.07,
-            "under": 8.75
+            "under": 8.83
           },
           "1.5": {
-            "over": 1.37,
-            "under": 3.13
+            "over": 1.36,
+            "under": 3.16
           },
           "2.5": {
-            "over": 2.12,
-            "under": 1.73
+            "over": 2.11,
+            "under": 1.74
           },
           "3.5": {
-            "over": 3.86,
-            "under": 1.26
+            "over": 3.82,
+            "under": 1.27
           },
           "4.5": {
-            "over": 7.67,
+            "over": 7.58,
             "under": 1.09
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 2.33,
-            "under": 1.61
+            "over": 2.37,
+            "under": 1.59
           },
           "1.5": {
-            "over": 8.03,
+            "over": 8.26,
             "under": 1.08
           }
         },
         "result_total": {
           "1.5": {
             "home_over": 1.36,
-            "draw_over": 9.49,
-            "away_over": 22.68,
-            "home_under": 6.3,
-            "draw_under": 15.59,
-            "away_under": 28.52
+            "draw_over": 9.73,
+            "away_over": 23.87,
+            "home_under": 6.24,
+            "draw_under": 15.56,
+            "away_under": 29.13
           },
           "2.5": {
             "home_over": 1.73,
-            "draw_over": 36.16,
-            "away_over": 29.96,
-            "home_under": 3.06,
-            "draw_under": 7.49,
-            "away_under": 23.71
+            "draw_over": 37.84,
+            "away_over": 31.63,
+            "home_under": 3.03,
+            "draw_under": 7.57,
+            "away_under": 24.4
           },
           "3.5": {
-            "home_over": 2.75,
-            "draw_over": 36.31,
-            "away_over": 96.29,
-            "home_under": 1.85,
-            "draw_under": 7.51,
-            "away_under": 15.48
+            "home_over": 2.74,
+            "draw_over": 38.03,
+            "away_over": 100.0,
+            "home_under": 1.83,
+            "draw_under": 7.61,
+            "away_under": 16.04
           },
           "4.5": {
-            "home_over": 4.74,
+            "home_over": 4.72,
             "draw_over": 100.0,
             "away_over": 100.0,
-            "home_under": 1.45,
-            "draw_under": 6.23,
-            "away_under": 14.13
+            "home_under": 1.44,
+            "draw_under": 6.33,
+            "away_under": 14.65
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.6,
-          "home_draw_no": 1.57,
-          "home_away_yes": 3.09,
-          "home_away_no": 1.6,
-          "draw_away_yes": 7.84,
-          "draw_away_no": 9.88
+          "home_draw_yes": 2.64,
+          "home_draw_no": 1.55,
+          "home_away_yes": 3.13,
+          "home_away_no": 1.58,
+          "draw_away_yes": 8.11,
+          "draw_away_no": 10.02
         },
         "x1x2_btts": {
-          "home_yes": 3.26,
-          "home_no": 1.66,
-          "away_yes": 31.09,
-          "away_no": 22.4,
-          "draw_yes": 9.76,
-          "draw_no": 16.05
+          "home_yes": 3.29,
+          "home_no": 1.64,
+          "away_yes": 32.76,
+          "away_no": 23.07,
+          "draw_yes": 10.03,
+          "draw_no": 16.04
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Getafe CF",
         "form": [
@@ -15138,7 +13845,7 @@
           "draw_no": 16.68
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Stade Rennais FC",
         "form": [
@@ -15318,29 +14025,29 @@
       "away": "FK Crvena Zvezda Belgrade",
       "time": "20:45",
       "odds": {
-        "home": 6.09,
-        "draw": 4.73,
-        "away": 1.55
+        "home": 6.29,
+        "draw": 4.82,
+        "away": 1.53
       },
       "markets": {
         "1x2": {
-          "home": 6.09,
-          "draw": 4.73,
-          "away": 1.55
+          "home": 6.29,
+          "draw": 4.82,
+          "away": 1.53
         },
         "dc": {
-          "home_draw": 2.43,
+          "home_draw": 2.49,
           "draw_away": 1.15,
-          "home_away": 1.22
+          "home_away": 1.21
         },
         "btts": {
-          "yes": 1.77,
-          "no": 2.06
+          "yes": 1.79,
+          "no": 2.04
         },
         "total_goals": {
           "0.5": {
             "over": 1.04,
-            "under": 13.43
+            "under": 13.45
           },
           "1.5": {
             "over": 1.21,
@@ -15351,7 +14058,7 @@
             "under": 2.32
           },
           "3.5": {
-            "over": 2.58,
+            "over": 2.59,
             "under": 1.53
           },
           "4.5": {
@@ -15359,98 +14066,98 @@
             "under": 1.21
           },
           "5.5": {
-            "over": 8.86,
+            "over": 8.9,
             "under": 1.08
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.57,
-            "under": 2.43
+            "over": 1.59,
+            "under": 2.38
           },
           "1.5": {
-            "over": 3.67,
-            "under": 1.29
+            "over": 3.79,
+            "under": 1.27
           },
           "2.5": {
-            "over": 9.96,
+            "over": 10.35,
             "under": 1.05
           }
         },
         "away_goals": {
           "0.5": {
             "over": 1.11,
-            "under": 6.63
+            "under": 6.74
           },
           "1.5": {
-            "over": 1.55,
-            "under": 2.47
+            "over": 1.54,
+            "under": 2.5
           },
           "2.5": {
-            "over": 2.65,
-            "under": 1.49
+            "over": 2.61,
+            "under": 1.5
           },
           "3.5": {
-            "over": 5.27,
-            "under": 1.16
+            "over": 5.16,
+            "under": 1.17
           },
           "4.5": {
-            "over": 10.82,
-            "under": 1.04
+            "over": 10.56,
+            "under": 1.05
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 7.36,
-            "draw_over": 5.38,
-            "away_over": 1.7,
-            "home_under": 18.86,
-            "draw_under": 16.32,
-            "away_under": 8.57
+            "home_over": 7.65,
+            "draw_over": 5.51,
+            "away_over": 1.68,
+            "home_under": 19.11,
+            "draw_under": 16.37,
+            "away_under": 8.42
           },
           "2.5": {
-            "home_over": 9.12,
-            "draw_over": 13.86,
-            "away_over": 2.09,
-            "home_under": 13.08,
-            "draw_under": 5.84,
-            "away_under": 4.32
+            "home_over": 9.51,
+            "draw_over": 14.38,
+            "away_over": 2.06,
+            "home_under": 13.37,
+            "draw_under": 5.93,
+            "away_under": 4.24
           },
           "3.5": {
-            "home_over": 19.9,
-            "draw_over": 13.93,
-            "away_over": 3.34,
-            "home_under": 7.44,
-            "draw_under": 5.86,
-            "away_under": 2.42
+            "home_over": 21.04,
+            "draw_over": 14.45,
+            "away_over": 3.29,
+            "home_under": 7.63,
+            "draw_under": 5.95,
+            "away_under": 2.38
           },
           "4.5": {
-            "home_over": 30.79,
-            "draw_over": 66.84,
-            "away_over": 5.46,
-            "home_under": 6.47,
-            "draw_under": 4.39,
-            "away_under": 1.9
+            "home_over": 32.57,
+            "draw_over": 70.3,
+            "away_over": 5.39,
+            "home_under": 6.67,
+            "draw_under": 4.47,
+            "away_under": 1.86
           }
         },
         "dc_btts": {
-          "home_draw_yes": 3.69,
-          "home_draw_no": 7.06,
-          "home_away_yes": 2.38,
-          "home_away_no": 2.23,
-          "draw_away_yes": 2.02,
-          "draw_away_no": 2.36
+          "home_draw_yes": 3.8,
+          "home_draw_no": 7.2,
+          "home_away_yes": 2.39,
+          "home_away_no": 2.2,
+          "draw_away_yes": 2.03,
+          "draw_away_no": 2.31
         },
         "x1x2_btts": {
-          "home_yes": 9.96,
-          "home_no": 11.51,
-          "away_yes": 2.95,
-          "away_no": 2.64,
-          "draw_yes": 5.44,
-          "draw_no": 16.52
+          "home_yes": 10.38,
+          "home_no": 11.83,
+          "away_yes": 2.93,
+          "away_no": 2.57,
+          "draw_yes": 5.59,
+          "draw_no": 16.63
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FC Iberia 1999",
         "form": [
@@ -15630,139 +14337,139 @@
       "away": "Juventus Turin",
       "time": "20:45",
       "odds": {
-        "home": 9.82,
+        "home": 10.21,
         "draw": 6.68,
-        "away": 1.3
+        "away": 1.29
       },
       "markets": {
         "1x2": {
-          "home": 9.82,
+          "home": 10.21,
           "draw": 6.68,
-          "away": 1.3
+          "away": 1.29
         },
         "dc": {
-          "home_draw": 3.42,
+          "home_draw": 3.45,
           "draw_away": 1.08,
           "home_away": 1.13
         },
         "btts": {
-          "yes": 1.83,
-          "no": 1.98
+          "yes": 1.87,
+          "no": 1.94
         },
         "total_goals": {
           "0.5": {
             "over": 1.02,
-            "under": 16.95
+            "under": 16.68
           },
           "1.5": {
-            "over": 1.14,
-            "under": 6.1
+            "over": 1.15,
+            "under": 5.94
           },
           "2.5": {
-            "over": 1.45,
-            "under": 2.86
+            "over": 1.46,
+            "under": 2.81
           },
           "3.5": {
-            "over": 2.11,
-            "under": 1.76
+            "over": 2.15,
+            "under": 1.74
           },
           "4.5": {
-            "over": 3.48,
-            "under": 1.33
+            "over": 3.56,
+            "under": 1.32
           },
           "5.5": {
-            "over": 6.34,
+            "over": 6.5,
             "under": 1.13
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.7,
-            "under": 2.16
+            "over": 1.74,
+            "under": 2.11
           },
           "1.5": {
-            "over": 4.38,
-            "under": 1.22
+            "over": 4.58,
+            "under": 1.2
           },
           "2.5": {
-            "over": 12.22,
+            "over": 12.73,
             "under": 1.03
           }
         },
         "away_goals": {
           "0.5": {
             "over": 1.06,
-            "under": 9.64
+            "under": 9.63
           },
           "1.5": {
-            "over": 1.31,
-            "under": 3.47
+            "over": 1.32,
+            "under": 3.43
           },
           "2.5": {
-            "over": 1.95,
+            "over": 1.96,
             "under": 1.86
           },
           "3.5": {
-            "over": 3.37,
-            "under": 1.33
+            "over": 3.41,
+            "under": 1.32
           },
           "4.5": {
-            "over": 6.5,
-            "under": 1.12
+            "over": 6.56,
+            "under": 1.11
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 11.45,
-            "draw_over": 7.05,
+            "home_over": 12.05,
+            "draw_over": 7.11,
             "away_over": 1.37,
-            "home_under": 29.62,
-            "draw_under": 23.32,
-            "away_under": 9.54
+            "home_under": 29.6,
+            "draw_under": 22.42,
+            "away_under": 9.26
           },
           "2.5": {
-            "home_over": 14.12,
-            "draw_over": 17.54,
+            "home_over": 14.94,
+            "draw_over": 18.17,
             "away_over": 1.62,
-            "home_under": 21.87,
-            "draw_under": 8.24,
-            "away_under": 4.4
+            "home_under": 22.09,
+            "draw_under": 8.11,
+            "away_under": 4.29
           },
           "3.5": {
-            "home_over": 31.63,
-            "draw_over": 17.9,
-            "away_over": 2.34,
-            "home_under": 12.13,
-            "draw_under": 8.41,
-            "away_under": 2.36
+            "home_over": 34.22,
+            "draw_over": 18.52,
+            "away_over": 2.36,
+            "home_under": 12.4,
+            "draw_under": 8.25,
+            "away_under": 2.32
           },
           "4.5": {
-            "home_over": 46.28,
-            "draw_over": 80.4,
-            "away_over": 3.59,
-            "home_under": 10.67,
-            "draw_under": 6.14,
-            "away_under": 1.75
+            "home_over": 50.26,
+            "draw_over": 85.64,
+            "away_over": 3.65,
+            "home_under": 10.93,
+            "draw_under": 6.09,
+            "away_under": 1.73
           }
         },
         "dc_btts": {
-          "home_draw_yes": 5.22,
-          "home_draw_no": 11.54,
-          "home_away_yes": 2.23,
-          "home_away_no": 2.05,
-          "draw_away_yes": 1.97,
-          "draw_away_no": 2.09
+          "home_draw_yes": 5.34,
+          "home_draw_no": 11.43,
+          "home_away_yes": 2.28,
+          "home_away_no": 2.02,
+          "draw_away_yes": 2.0,
+          "draw_away_no": 2.04
         },
         "x1x2_btts": {
-          "home_yes": 15.18,
-          "home_no": 19.99,
-          "away_yes": 2.49,
-          "away_no": 2.2,
-          "draw_yes": 7.36,
-          "draw_no": 24.46
+          "home_yes": 16.04,
+          "home_no": 20.28,
+          "away_yes": 2.53,
+          "away_no": 2.15,
+          "draw_yes": 7.42,
+          "draw_no": 23.51
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Hapoel Be`er Sheva FC",
         "form": [
@@ -16078,7 +14785,7 @@
           "draw_no": 12.75
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "SC Freiburg",
         "form": [
@@ -16394,7 +15101,7 @@
           "draw_no": 15.5
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FC Copenhagen",
         "form": [
@@ -16574,139 +15281,139 @@
       "away": "FC Midtjylland",
       "time": "20:45",
       "odds": {
-        "home": 9.36,
-        "draw": 6.39,
-        "away": 1.32
+        "home": 9.72,
+        "draw": 6.51,
+        "away": 1.31
       },
       "markets": {
         "1x2": {
-          "home": 9.36,
-          "draw": 6.39,
-          "away": 1.32
+          "home": 9.72,
+          "draw": 6.51,
+          "away": 1.31
         },
         "dc": {
-          "home_draw": 3.29,
-          "draw_away": 1.09,
+          "home_draw": 3.37,
+          "draw_away": 1.08,
           "home_away": 1.14
         },
         "btts": {
           "yes": 1.82,
-          "no": 1.99
+          "no": 2.0
         },
         "total_goals": {
           "0.5": {
             "over": 1.02,
-            "under": 16.63
+            "under": 16.92
           },
           "1.5": {
-            "over": 1.15,
-            "under": 5.91
+            "over": 1.14,
+            "under": 6.1
           },
           "2.5": {
-            "over": 1.47,
-            "under": 2.79
+            "over": 1.45,
+            "under": 2.85
           },
           "3.5": {
-            "over": 2.16,
-            "under": 1.73
+            "over": 2.11,
+            "under": 1.76
           },
           "4.5": {
-            "over": 3.59,
-            "under": 1.31
+            "over": 3.48,
+            "under": 1.33
           },
           "5.5": {
-            "over": 6.55,
+            "over": 6.34,
             "under": 1.13
           }
         },
         "home_goals": {
           "0.5": {
             "over": 1.69,
-            "under": 2.18
+            "under": 2.17
           },
           "1.5": {
-            "over": 4.33,
+            "over": 4.35,
             "under": 1.22
           },
           "2.5": {
-            "over": 11.93,
+            "over": 12.07,
             "under": 1.03
           }
         },
         "away_goals": {
           "0.5": {
             "over": 1.06,
-            "under": 9.32
+            "under": 9.57
           },
           "1.5": {
-            "over": 1.33,
-            "under": 3.33
+            "over": 1.32,
+            "under": 3.43
           },
           "2.5": {
-            "over": 2.0,
-            "under": 1.82
+            "over": 1.96,
+            "under": 1.85
           },
           "3.5": {
-            "over": 3.53,
-            "under": 1.3
+            "over": 3.41,
+            "under": 1.32
           },
           "4.5": {
-            "over": 6.84,
+            "over": 6.56,
             "under": 1.11
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 10.97,
-            "draw_over": 6.8,
-            "away_over": 1.4,
-            "home_under": 28.23,
-            "draw_under": 22.28,
-            "away_under": 9.38
+            "home_over": 11.33,
+            "draw_over": 6.88,
+            "away_over": 1.38,
+            "home_under": 29.58,
+            "draw_under": 22.96,
+            "away_under": 9.62
           },
           "2.5": {
-            "home_over": 13.53,
+            "home_over": 13.94,
             "draw_over": 17.0,
-            "away_over": 1.66,
-            "home_under": 20.73,
-            "draw_under": 7.89,
-            "away_under": 4.36
+            "away_over": 1.63,
+            "home_under": 21.77,
+            "draw_under": 8.07,
+            "away_under": 4.44
           },
           "3.5": {
-            "home_over": 30.28,
-            "draw_over": 17.32,
-            "away_over": 2.42,
-            "home_under": 11.54,
-            "draw_under": 8.03,
-            "away_under": 2.35
+            "home_over": 31.1,
+            "draw_over": 17.35,
+            "away_over": 2.36,
+            "home_under": 12.06,
+            "draw_under": 8.23,
+            "away_under": 2.37
           },
           "4.5": {
-            "home_over": 44.53,
-            "draw_over": 78.36,
-            "away_over": 3.74,
-            "home_under": 10.14,
-            "draw_under": 5.88,
+            "home_over": 45.5,
+            "draw_over": 77.5,
+            "away_over": 3.61,
+            "home_under": 10.59,
+            "draw_under": 6.0,
             "away_under": 1.76
           }
         },
         "dc_btts": {
-          "home_draw_yes": 5.01,
-          "home_draw_no": 10.93,
-          "home_away_yes": 2.25,
+          "home_draw_yes": 5.11,
+          "home_draw_no": 11.41,
+          "home_away_yes": 2.23,
           "home_away_no": 2.07,
-          "draw_away_yes": 1.97,
-          "draw_away_no": 2.11
+          "draw_away_yes": 1.96,
+          "draw_away_no": 2.1
         },
         "x1x2_btts": {
-          "home_yes": 14.57,
-          "home_no": 18.9,
-          "away_yes": 2.53,
-          "away_no": 2.23,
-          "draw_yes": 7.08,
-          "draw_no": 23.29
+          "home_yes": 15.02,
+          "home_no": 19.89,
+          "away_yes": 2.49,
+          "away_no": 2.22,
+          "draw_yes": 7.18,
+          "draw_no": 24.07
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Lincoln Red Imps",
         "form": [
@@ -16902,127 +15609,127 @@
           "home_away": 1.29
         },
         "btts": {
-          "yes": 1.63,
-          "no": 2.29
+          "yes": 1.61,
+          "no": 2.33
         },
         "total_goals": {
           "0.5": {
             "over": 1.04,
-            "under": 12.54
+            "under": 12.81
           },
           "1.5": {
-            "over": 1.22,
-            "under": 4.57
+            "over": 1.21,
+            "under": 4.69
           },
           "2.5": {
-            "over": 1.68,
-            "under": 2.24
+            "over": 1.66,
+            "under": 2.28
           },
           "3.5": {
-            "over": 2.65,
-            "under": 1.51
+            "over": 2.59,
+            "under": 1.53
           },
           "4.5": {
-            "over": 4.84,
-            "under": 1.2
+            "over": 4.71,
+            "under": 1.21
           },
           "5.5": {
-            "over": 9.23,
-            "under": 1.07
+            "over": 8.91,
+            "under": 1.08
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.4,
-            "under": 2.99
+            "over": 1.39,
+            "under": 3.04
           },
           "1.5": {
-            "over": 2.84,
-            "under": 1.43
+            "over": 2.8,
+            "under": 1.44
           },
           "2.5": {
-            "over": 7.12,
+            "over": 6.98,
             "under": 1.1
           },
           "3.5": {
-            "over": 15.57,
-            "under": 1.01
+            "over": 15.22,
+            "under": 1.02
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.16,
-            "under": 5.34
+            "over": 1.15,
+            "under": 5.45
           },
           "1.5": {
-            "over": 1.75,
-            "under": 2.08
+            "over": 1.74,
+            "under": 2.11
           },
           "2.5": {
-            "over": 3.3,
-            "under": 1.34
+            "over": 3.25,
+            "under": 1.35
           },
           "3.5": {
-            "over": 7.06,
+            "over": 6.9,
             "under": 1.1
           },
           "4.5": {
-            "over": 13.99,
+            "over": 13.77,
             "under": 1.02
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 4.89,
-            "draw_over": 4.39,
-            "away_over": 2.11,
-            "home_under": 15.41,
-            "draw_under": 15.01,
-            "away_under": 9.79
+            "home_over": 4.85,
+            "draw_over": 4.36,
+            "away_over": 2.1,
+            "home_under": 15.77,
+            "draw_under": 15.4,
+            "away_under": 10.04
           },
           "2.5": {
-            "home_over": 6.0,
-            "draw_over": 10.59,
-            "away_over": 2.58,
-            "home_under": 9.89,
-            "draw_under": 5.05,
-            "away_under": 5.21
+            "home_over": 5.93,
+            "draw_over": 10.33,
+            "away_over": 2.55,
+            "home_under": 10.08,
+            "draw_under": 5.11,
+            "away_under": 5.32
           },
           "3.5": {
-            "home_over": 11.85,
-            "draw_over": 10.61,
-            "away_over": 4.29,
-            "home_under": 5.48,
-            "draw_under": 5.06,
-            "away_under": 2.87
+            "home_over": 11.57,
+            "draw_over": 10.35,
+            "away_over": 4.21,
+            "home_under": 5.54,
+            "draw_under": 5.12,
+            "away_under": 2.91
           },
           "4.5": {
-            "home_over": 18.57,
-            "draw_over": 47.53,
-            "away_over": 6.96,
-            "home_under": 4.65,
-            "draw_under": 3.71,
-            "away_under": 2.29
+            "home_over": 18.02,
+            "draw_over": 45.41,
+            "away_over": 6.78,
+            "home_under": 4.69,
+            "draw_under": 3.72,
+            "away_under": 2.31
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.79,
-          "home_draw_no": 5.5,
-          "home_away_yes": 2.34,
-          "home_away_no": 2.55,
-          "draw_away_yes": 2.01,
-          "draw_away_no": 2.93
+          "home_draw_yes": 2.76,
+          "home_draw_no": 5.61,
+          "home_away_yes": 2.31,
+          "home_away_no": 2.59,
+          "draw_away_yes": 1.99,
+          "draw_away_no": 2.97
         },
         "x1x2_btts": {
-          "home_yes": 6.74,
-          "home_no": 8.21,
-          "away_yes": 3.34,
-          "away_no": 3.48,
-          "draw_yes": 4.41,
-          "draw_no": 15.07
+          "home_yes": 6.66,
+          "home_no": 8.33,
+          "away_yes": 3.3,
+          "away_no": 3.53,
+          "draw_yes": 4.38,
+          "draw_no": 15.46
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "SK Brann",
         "form": [
@@ -17202,24 +15909,24 @@
       "away": "PFC CSKA Sofia",
       "time": "20:45",
       "odds": {
-        "home": 4.19,
-        "draw": 3.83,
-        "away": 1.92
+        "home": 4.34,
+        "draw": 3.88,
+        "away": 1.88
       },
       "markets": {
         "1x2": {
-          "home": 4.19,
-          "draw": 3.83,
-          "away": 1.92
+          "home": 4.34,
+          "draw": 3.88,
+          "away": 1.88
         },
         "dc": {
-          "home_draw": 1.89,
-          "draw_away": 1.26,
+          "home_draw": 1.93,
+          "draw_away": 1.24,
           "home_away": 1.29
         },
         "btts": {
-          "yes": 1.69,
-          "no": 2.18
+          "yes": 1.7,
+          "no": 2.16
         },
         "total_goals": {
           "0.5": {
@@ -17243,102 +15950,102 @@
             "under": 1.17
           },
           "5.5": {
-            "over": 10.35,
+            "over": 10.41,
             "under": 1.06
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.43,
-            "under": 2.85
+            "over": 1.45,
+            "under": 2.78
           },
           "1.5": {
-            "over": 2.99,
-            "under": 1.4
+            "over": 3.08,
+            "under": 1.38
           },
           "2.5": {
-            "over": 7.67,
-            "under": 1.09
+            "over": 7.98,
+            "under": 1.08
           },
           "3.5": {
-            "over": 16.23,
+            "over": 16.59,
             "under": 1.01
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.18,
-            "under": 5.0
+            "over": 1.17,
+            "under": 5.12
           },
           "1.5": {
-            "over": 1.82,
-            "under": 1.99
+            "over": 1.8,
+            "under": 2.02
           },
           "2.5": {
-            "over": 3.51,
-            "under": 1.31
+            "over": 3.43,
+            "under": 1.32
           },
           "3.5": {
-            "over": 7.65,
+            "over": 7.45,
             "under": 1.09
           },
           "4.5": {
-            "over": 14.94,
+            "over": 14.69,
             "under": 1.02
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 5.02,
-            "draw_over": 4.47,
-            "away_over": 2.17,
-            "home_under": 14.16,
-            "draw_under": 13.53,
-            "away_under": 8.99
+            "home_over": 5.23,
+            "draw_over": 4.54,
+            "away_over": 2.12,
+            "home_under": 14.42,
+            "draw_under": 13.55,
+            "away_under": 8.83
           },
           "2.5": {
-            "home_over": 6.25,
-            "draw_over": 11.47,
-            "away_over": 2.69,
-            "home_under": 9.23,
-            "draw_under": 4.8,
-            "away_under": 4.88
+            "home_over": 6.53,
+            "draw_over": 11.74,
+            "away_over": 2.63,
+            "home_under": 9.47,
+            "draw_under": 4.84,
+            "away_under": 4.77
           },
           "3.5": {
-            "home_over": 12.88,
-            "draw_over": 11.47,
-            "away_over": 4.64,
-            "home_under": 5.27,
-            "draw_under": 4.8,
-            "away_under": 2.76
+            "home_over": 13.59,
+            "draw_over": 11.73,
+            "away_over": 4.52,
+            "home_under": 5.42,
+            "draw_under": 4.84,
+            "away_under": 2.71
           },
           "4.5": {
-            "home_over": 20.67,
-            "draw_over": 55.47,
-            "away_over": 7.75,
-            "home_under": 4.52,
-            "draw_under": 3.62,
-            "away_under": 2.24
+            "home_over": 21.81,
+            "draw_over": 57.27,
+            "away_over": 7.57,
+            "home_under": 4.67,
+            "draw_under": 3.66,
+            "away_under": 2.19
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.86,
-          "home_draw_no": 5.12,
+          "home_draw_yes": 2.94,
+          "home_draw_no": 5.23,
           "home_away_yes": 2.46,
-          "home_away_no": 2.45,
+          "home_away_no": 2.42,
           "draw_away_yes": 2.08,
-          "draw_away_no": 2.79
+          "draw_away_no": 2.72
         },
         "x1x2_btts": {
-          "home_yes": 7.05,
-          "home_no": 7.77,
-          "away_yes": 3.52,
-          "away_no": 3.35,
-          "draw_yes": 4.48,
-          "draw_no": 13.57
+          "home_yes": 7.33,
+          "home_no": 8.02,
+          "away_yes": 3.47,
+          "away_no": 3.25,
+          "draw_yes": 4.55,
+          "draw_no": 13.59
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Kuopion Palloseura",
         "form": [
@@ -17518,33 +16225,33 @@
       "away": "Olympiacos Piraeus",
       "time": "20:45",
       "odds": {
-        "home": 6.02,
-        "draw": 4.61,
+        "home": 6.03,
+        "draw": 4.57,
         "away": 1.57
       },
       "markets": {
         "1x2": {
-          "home": 6.02,
-          "draw": 4.61,
+          "home": 6.03,
+          "draw": 4.57,
           "away": 1.57
         },
         "dc": {
-          "home_draw": 2.4,
+          "home_draw": 2.37,
           "draw_away": 1.16,
-          "home_away": 1.22
+          "home_away": 1.23
         },
         "btts": {
-          "yes": 1.82,
-          "no": 2.0
+          "yes": 1.81,
+          "no": 2.01
         },
         "total_goals": {
           "0.5": {
             "over": 1.04,
-            "under": 12.68
+            "under": 12.65
           },
           "1.5": {
             "over": 1.23,
-            "under": 4.4
+            "under": 4.42
           },
           "2.5": {
             "over": 1.71,
@@ -17559,40 +16266,40 @@
             "under": 1.19
           },
           "5.5": {
-            "over": 9.7,
+            "over": 9.69,
             "under": 1.07
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.6,
-            "under": 2.36
+            "over": 1.59,
+            "under": 2.37
           },
           "1.5": {
-            "over": 3.82,
+            "over": 3.81,
             "under": 1.27
           },
           "2.5": {
-            "over": 10.46,
+            "over": 10.37,
             "under": 1.05
           }
         },
         "away_goals": {
           "0.5": {
             "over": 1.12,
-            "under": 6.28
+            "under": 6.27
           },
           "1.5": {
-            "over": 1.59,
-            "under": 2.37
+            "over": 1.6,
+            "under": 2.36
           },
           "2.5": {
             "over": 2.78,
             "under": 1.45
           },
           "3.5": {
-            "over": 5.64,
-            "under": 1.15
+            "over": 5.66,
+            "under": 1.14
           },
           "4.5": {
             "over": 11.58,
@@ -17601,56 +16308,56 @@
         },
         "result_total": {
           "1.5": {
-            "home_over": 7.47,
-            "draw_over": 5.4,
-            "away_over": 1.74,
-            "home_under": 17.68,
-            "draw_under": 14.98,
-            "away_under": 8.05
+            "home_over": 7.45,
+            "draw_over": 5.33,
+            "away_over": 1.75,
+            "home_under": 17.74,
+            "draw_under": 14.89,
+            "away_under": 8.11
           },
           "2.5": {
-            "home_over": 9.36,
-            "draw_over": 14.6,
-            "away_over": 2.16,
-            "home_under": 12.37,
-            "draw_under": 5.57,
-            "away_under": 4.13
+            "home_over": 9.33,
+            "draw_over": 14.37,
+            "away_over": 2.17,
+            "home_under": 12.39,
+            "draw_under": 5.52,
+            "away_under": 4.16
           },
           "3.5": {
-            "home_over": 21.09,
-            "draw_over": 14.62,
+            "home_over": 20.97,
+            "draw_over": 14.4,
             "away_over": 3.56,
-            "home_under": 7.17,
-            "draw_under": 5.57,
-            "away_under": 2.36
+            "home_under": 7.18,
+            "draw_under": 5.53,
+            "away_under": 2.37
           },
           "4.5": {
-            "home_over": 33.24,
-            "draw_over": 74.49,
-            "away_over": 5.95,
+            "home_over": 32.99,
+            "draw_over": 72.96,
+            "away_over": 5.96,
             "home_under": 6.3,
-            "draw_under": 4.26,
-            "away_under": 1.87
+            "draw_under": 4.22,
+            "away_under": 1.88
           }
         },
         "dc_btts": {
-          "home_draw_yes": 3.72,
-          "home_draw_no": 6.61,
+          "home_draw_yes": 3.69,
+          "home_draw_no": 6.6,
           "home_away_yes": 2.47,
-          "home_away_no": 2.18,
-          "draw_away_yes": 2.08,
-          "draw_away_no": 2.29
+          "home_away_no": 2.19,
+          "draw_away_yes": 2.07,
+          "draw_away_no": 2.3
         },
         "x1x2_btts": {
-          "home_yes": 10.23,
-          "home_no": 10.94,
+          "home_yes": 10.21,
+          "home_no": 10.96,
           "away_yes": 3.08,
-          "away_no": 2.59,
-          "draw_yes": 5.45,
-          "draw_no": 15.13
+          "away_no": 2.6,
+          "draw_yes": 5.38,
+          "draw_no": 15.04
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "NK Celje",
         "form": [
@@ -17830,33 +16537,33 @@
       "away": "Celtic Glasgow",
       "time": "20:45",
       "odds": {
-        "home": 3.13,
-        "draw": 3.79,
-        "away": 2.29
+        "home": 3.22,
+        "draw": 3.83,
+        "away": 2.23
       },
       "markets": {
         "1x2": {
-          "home": 3.13,
-          "draw": 3.79,
-          "away": 2.29
+          "home": 3.22,
+          "draw": 3.83,
+          "away": 2.23
         },
         "dc": {
-          "home_draw": 1.64,
-          "draw_away": 1.39,
-          "home_away": 1.3
+          "home_draw": 1.67,
+          "draw_away": 1.37,
+          "home_away": 1.29
         },
         "btts": {
           "yes": 1.53,
-          "no": 2.54
+          "no": 2.51
         },
         "total_goals": {
           "0.5": {
             "over": 1.03,
-            "under": 13.67
+            "under": 13.68
           },
           "1.5": {
             "over": 1.19,
-            "under": 4.99
+            "under": 4.98
           },
           "2.5": {
             "over": 1.61,
@@ -17867,7 +16574,7 @@
             "under": 1.58
           },
           "4.5": {
-            "over": 4.38,
+            "over": 4.39,
             "under": 1.23
           },
           "5.5": {
@@ -17877,96 +16584,96 @@
         },
         "home_goals": {
           "0.5": {
-            "over": 1.27,
-            "under": 3.78
+            "over": 1.28,
+            "under": 3.7
           },
           "1.5": {
-            "over": 2.26,
-            "under": 1.65
+            "over": 2.3,
+            "under": 1.62
           },
           "2.5": {
-            "over": 5.04,
+            "over": 5.17,
             "under": 1.17
           },
           "3.5": {
-            "over": 11.59,
+            "over": 11.88,
             "under": 1.04
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.19,
-            "under": 4.81
+            "over": 1.18,
+            "under": 4.91
           },
           "1.5": {
-            "over": 1.88,
-            "under": 1.93
+            "over": 1.86,
+            "under": 1.96
           },
           "2.5": {
-            "over": 3.72,
-            "under": 1.28
+            "over": 3.64,
+            "under": 1.29
           },
           "3.5": {
-            "over": 8.21,
+            "over": 8.03,
             "under": 1.08
           },
           "4.5": {
-            "over": 15.59,
-            "under": 1.01
+            "over": 15.23,
+            "under": 1.02
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 3.49,
-            "draw_over": 4.15,
-            "away_over": 2.5,
-            "home_under": 14.34,
-            "draw_under": 17.02,
-            "away_under": 11.98
+            "home_over": 3.59,
+            "draw_over": 4.2,
+            "away_over": 2.43,
+            "home_under": 14.5,
+            "draw_under": 17.11,
+            "away_under": 11.76
           },
           "2.5": {
-            "home_over": 4.19,
-            "draw_over": 9.13,
-            "away_over": 3.0,
-            "home_under": 8.51,
-            "draw_under": 5.28,
-            "away_under": 6.59
+            "home_over": 4.32,
+            "draw_over": 9.29,
+            "away_over": 2.92,
+            "home_under": 8.66,
+            "draw_under": 5.33,
+            "away_under": 6.43
           },
           "3.5": {
-            "home_over": 7.45,
-            "draw_over": 9.15,
-            "away_over": 5.0,
-            "home_under": 4.52,
-            "draw_under": 5.29,
-            "away_under": 3.49
+            "home_over": 7.73,
+            "draw_over": 9.31,
+            "away_over": 4.86,
+            "home_under": 4.6,
+            "draw_under": 5.34,
+            "away_under": 3.42
           },
           "4.5": {
-            "home_over": 11.47,
-            "draw_over": 36.77,
-            "away_over": 7.79,
-            "home_under": 3.71,
-            "draw_under": 3.71,
-            "away_under": 2.79
+            "home_over": 11.9,
+            "draw_over": 37.56,
+            "away_over": 7.59,
+            "home_under": 3.79,
+            "draw_under": 3.75,
+            "away_under": 2.72
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.35,
-          "home_draw_no": 4.87,
+          "home_draw_yes": 2.39,
+          "home_draw_no": 4.97,
           "home_away_yes": 2.18,
-          "home_away_no": 2.82,
-          "draw_away_yes": 2.05,
-          "draw_away_no": 3.74
+          "home_away_no": 2.8,
+          "draw_away_yes": 2.04,
+          "draw_away_no": 3.65
         },
         "x1x2_btts": {
-          "home_yes": 4.84,
-          "home_no": 6.54,
-          "away_yes": 3.65,
-          "away_no": 4.61,
-          "draw_yes": 4.16,
-          "draw_no": 17.05
+          "home_yes": 4.97,
+          "home_no": 6.7,
+          "away_yes": 3.58,
+          "away_no": 4.46,
+          "draw_yes": 4.21,
+          "draw_no": 17.15
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AC Omonia Nicosia",
         "form": [
@@ -18146,29 +16853,29 @@
       "away": "NEC Nijmegen",
       "time": "20:45",
       "odds": {
-        "home": 6.54,
-        "draw": 5.46,
-        "away": 1.46
+        "home": 6.03,
+        "draw": 5.29,
+        "away": 1.5
       },
       "markets": {
         "1x2": {
-          "home": 6.54,
-          "draw": 5.46,
-          "away": 1.46
+          "home": 6.03,
+          "draw": 5.29,
+          "away": 1.5
         },
         "dc": {
-          "home_draw": 2.68,
-          "draw_away": 1.14,
-          "home_away": 1.18
+          "home_draw": 2.56,
+          "draw_away": 1.15,
+          "home_away": 1.19
         },
         "btts": {
-          "yes": 1.6,
-          "no": 2.36
+          "yes": 1.57,
+          "no": 2.43
         },
         "total_goals": {
           "0.5": {
             "over": 1.02,
-            "under": 17.21
+            "under": 17.2
           },
           "1.5": {
             "over": 1.13,
@@ -18193,96 +16900,96 @@
         },
         "home_goals": {
           "0.5": {
-            "over": 1.47,
-            "under": 2.71
+            "over": 1.44,
+            "under": 2.82
           },
           "1.5": {
-            "over": 3.17,
-            "under": 1.36
+            "over": 3.01,
+            "under": 1.39
           },
           "2.5": {
-            "over": 8.21,
-            "under": 1.08
+            "over": 7.64,
+            "under": 1.09
           },
           "3.5": {
-            "over": 16.94,
+            "over": 16.24,
             "under": 1.01
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.07,
-            "under": 8.62
+            "over": 1.08,
+            "under": 8.27
           },
           "1.5": {
-            "over": 1.38,
-            "under": 3.08
+            "over": 1.4,
+            "under": 2.99
           },
           "2.5": {
-            "over": 2.13,
-            "under": 1.72
+            "over": 2.19,
+            "under": 1.69
           },
           "3.5": {
-            "over": 3.86,
-            "under": 1.26
+            "over": 4.02,
+            "under": 1.25
           },
           "4.5": {
-            "over": 7.64,
-            "under": 1.09
+            "over": 7.99,
+            "under": 1.08
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 7.15,
-            "draw_over": 5.61,
-            "away_over": 1.53,
-            "home_under": 25.85,
-            "draw_under": 24.72,
-            "away_under": 11.35
+            "home_over": 6.56,
+            "draw_over": 5.44,
+            "away_over": 1.57,
+            "home_under": 24.95,
+            "draw_under": 24.86,
+            "away_under": 11.64
           },
           "2.5": {
-            "home_over": 8.55,
-            "draw_over": 12.05,
-            "away_over": 1.77,
-            "home_under": 17.41,
-            "draw_under": 7.61,
-            "away_under": 5.33
+            "home_over": 7.8,
+            "draw_over": 11.44,
+            "away_over": 1.82,
+            "home_under": 16.49,
+            "draw_under": 7.5,
+            "away_under": 5.5
           },
           "3.5": {
-            "home_over": 16.47,
-            "draw_over": 12.23,
-            "away_over": 2.56,
-            "home_under": 9.0,
-            "draw_under": 7.72,
-            "away_under": 2.73
+            "home_over": 14.69,
+            "draw_over": 11.6,
+            "away_over": 2.64,
+            "home_under": 8.45,
+            "draw_under": 7.6,
+            "away_under": 2.8
           },
           "4.5": {
-            "home_over": 23.79,
-            "draw_over": 46.62,
-            "away_over": 3.83,
-            "home_under": 7.64,
-            "draw_under": 5.28,
-            "away_under": 2.02
+            "home_over": 21.21,
+            "draw_over": 43.29,
+            "away_over": 3.93,
+            "home_under": 7.13,
+            "draw_under": 5.15,
+            "away_under": 2.08
           }
         },
         "dc_btts": {
-          "home_draw_yes": 3.73,
-          "home_draw_no": 9.81,
-          "home_away_yes": 2.03,
-          "home_away_no": 2.47,
-          "draw_away_yes": 1.82,
-          "draw_away_no": 2.62
+          "home_draw_yes": 3.52,
+          "home_draw_no": 9.38,
+          "home_away_yes": 2.01,
+          "home_away_no": 2.54,
+          "draw_away_yes": 1.81,
+          "draw_away_no": 2.74
         },
         "x1x2_btts": {
-          "home_yes": 9.31,
-          "home_no": 14.97,
-          "away_yes": 2.45,
-          "away_no": 2.82,
-          "draw_yes": 5.77,
-          "draw_no": 25.51
+          "home_yes": 8.51,
+          "home_no": 14.0,
+          "away_yes": 2.47,
+          "away_no": 2.96,
+          "draw_yes": 5.56,
+          "draw_no": 25.54
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FC Ararat-Armenia",
         "form": [
@@ -18598,7 +17305,7 @@
           "draw_no": 18.23
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Jagiellonia Bialystok",
         "form": [
@@ -18914,7 +17621,7 @@
           "draw_no": 13.07
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Olympique Marseille",
         "form": [
@@ -19234,7 +17941,7 @@
           "draw_no": 19.72
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "RSC Anderlecht",
         "form": [
@@ -19522,7 +18229,7 @@
           "draw_no": 5.4
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Abo Qair Semads",
         "form": [
@@ -19718,103 +18425,103 @@
           "home_away": 1.24
         },
         "btts": {
-          "yes": 2.22,
-          "no": 1.59
+          "yes": 2.32,
+          "no": 1.54
         },
         "total_goals": {
           "0.5": {
-            "over": 1.07,
-            "under": 7.8
+            "over": 1.08,
+            "under": 7.58
           },
           "1.5": {
-            "over": 1.39,
-            "under": 2.9
+            "over": 1.43,
+            "under": 2.79
           },
           "2.5": {
-            "over": 2.18,
-            "under": 1.66
+            "over": 2.28,
+            "under": 1.61
           },
           "3.5": {
-            "over": 3.99,
-            "under": 1.24
+            "over": 4.3,
+            "under": 1.21
           },
           "4.5": {
-            "over": 7.8,
-            "under": 1.07
+            "over": 8.4,
+            "under": 1.06
           },
           "5.5": {
-            "over": 12.97,
-            "under": 1.02
+            "over": 14.0,
+            "under": 1.01
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.81,
-            "under": 1.83
+            "over": 1.86,
+            "under": 1.78
           },
           "1.5": {
-            "over": 4.9,
-            "under": 1.12
+            "over": 5.13,
+            "under": 1.1
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.15,
-            "under": 4.3
+            "over": 1.17,
+            "under": 4.12
           },
           "1.5": {
-            "over": 1.81,
-            "under": 1.83
+            "over": 1.86,
+            "under": 1.78
           },
           "2.5": {
-            "over": 3.49,
-            "under": 1.23
+            "over": 3.64,
+            "under": 1.21
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 9.59,
-            "draw_over": 5.79,
-            "away_over": 1.98,
-            "home_under": 12.98,
-            "draw_under": 8.99,
-            "away_under": 5.59
+            "home_over": 10.0,
+            "draw_over": 6.0,
+            "away_over": 2.02,
+            "home_under": 12.0,
+            "draw_under": 8.4,
+            "away_under": 5.2
           },
           "2.5": {
-            "home_over": 12.98,
-            "draw_over": 22.96,
-            "away_over": 2.7,
-            "home_under": 9.78,
-            "draw_under": 4.29,
-            "away_under": 3.09
+            "home_over": 14.0,
+            "draw_over": 25.0,
+            "away_over": 2.8,
+            "home_under": 9.4,
+            "draw_under": 4.2,
+            "away_under": 2.95
           },
           "3.5": {
-            "home_over": 40.0,
-            "draw_over": 22.0,
-            "away_over": 5.2,
-            "home_under": 6.4,
-            "draw_under": 4.2,
-            "away_under": 2.0
+            "home_over": 39.93,
+            "draw_over": 24.96,
+            "away_over": 5.59,
+            "home_under": 6.39,
+            "draw_under": 4.19,
+            "away_under": 1.96
           }
         },
         "dc_btts": {
-          "home_draw_yes": 4.1,
-          "home_draw_no": 4.4,
-          "home_away_yes": 3.2,
-          "home_away_no": 1.8,
-          "draw_away_yes": 2.46,
-          "draw_away_no": 1.8
+          "home_draw_yes": 4.3,
+          "home_draw_no": 4.3,
+          "home_away_yes": 3.35,
+          "home_away_no": 1.76,
+          "draw_away_yes": 2.55,
+          "draw_away_no": 1.75
         },
         "x1x2_btts": {
-          "home_yes": 13.95,
-          "home_no": 8.57,
-          "away_yes": 3.99,
-          "away_no": 2.15,
-          "draw_yes": 5.58,
-          "draw_no": 8.57
+          "home_yes": 14.0,
+          "home_no": 8.4,
+          "away_yes": 4.2,
+          "away_no": 2.11,
+          "draw_yes": 5.8,
+          "draw_no": 8.0
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Ghazl El Mahallah",
         "form": [
@@ -20016,19 +18723,19 @@
       "time": "22:00",
       "odds": {
         "home": 1.41,
-        "draw": 4.07,
-        "away": 9.53
+        "draw": 4.16,
+        "away": 9.12
       },
       "markets": {
         "1x2": {
           "home": 1.41,
-          "draw": 4.07,
-          "away": 9.53
+          "draw": 4.16,
+          "away": 9.12
         },
         "total_goals": {
           "1.5": {
-            "over": 1.44,
-            "under": 2.72
+            "over": 1.46,
+            "under": 2.68
           },
           "2.5": {
             "over": 2.38,
@@ -20042,11 +18749,11 @@
         "home_goals": {
           "0.5": {
             "over": 1.15,
-            "under": 4.39
+            "under": 4.3
           },
           "1.5": {
-            "over": 1.74,
-            "under": 1.9
+            "over": 1.75,
+            "under": 1.89
           },
           "2.5": {
             "over": 3.2,
@@ -20055,16 +18762,16 @@
         },
         "away_goals": {
           "0.5": {
-            "over": 2.28,
-            "under": 1.51
+            "over": 2.25,
+            "under": 1.53
           },
           "1.5": {
-            "over": 6.8,
-            "under": 1.05
+            "over": 6.57,
+            "under": 1.06
           }
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "MC Alger",
         "form": [
@@ -20390,7 +19097,7 @@
           "draw_no": 11.53
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "US Orleans",
         "form": [
@@ -20657,7 +19364,7 @@
           }
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Crumlin United",
         "form": [
@@ -20973,7 +19680,7 @@
           "draw_no": 20.5
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Heart of Midlothian FC",
         "form": [
@@ -21289,7 +19996,7 @@
           "draw_no": 11.84
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AC Milan",
         "form": [
@@ -21469,143 +20176,143 @@
       "away": "FC Nordsjaelland",
       "time": "23:00",
       "odds": {
-        "home": 2.33,
-        "draw": 3.62,
-        "away": 3.19
+        "home": 2.39,
+        "draw": 3.55,
+        "away": 3.13
       },
       "markets": {
         "1x2": {
-          "home": 2.33,
-          "draw": 3.62,
-          "away": 3.19
+          "home": 2.39,
+          "draw": 3.55,
+          "away": 3.13
         },
         "dc": {
-          "home_draw": 1.38,
-          "draw_away": 1.63,
-          "home_away": 1.32
+          "home_draw": 1.39,
+          "draw_away": 1.6,
+          "home_away": 1.33
         },
         "btts": {
-          "yes": 1.64,
-          "no": 2.28
+          "yes": 1.63,
+          "no": 2.3
         },
         "total_goals": {
           "0.5": {
             "over": 1.05,
-            "under": 11.57
+            "under": 11.54
           },
           "1.5": {
             "over": 1.25,
-            "under": 4.18
+            "under": 4.2
           },
           "2.5": {
             "over": 1.77,
             "under": 2.1
           },
           "3.5": {
-            "over": 2.87,
-            "under": 1.44
+            "over": 2.86,
+            "under": 1.45
           },
           "4.5": {
-            "over": 5.42,
+            "over": 5.4,
             "under": 1.17
           },
           "5.5": {
-            "over": 10.44,
+            "over": 10.41,
             "under": 1.06
           }
         },
         "home_goals": {
           "0.5": {
             "over": 1.23,
-            "under": 4.26
+            "under": 4.21
           },
           "1.5": {
-            "over": 2.05,
-            "under": 1.78
+            "over": 2.07,
+            "under": 1.76
           },
           "2.5": {
-            "over": 4.29,
+            "over": 4.37,
             "under": 1.22
           },
           "3.5": {
-            "over": 9.65,
-            "under": 1.06
+            "over": 9.95,
+            "under": 1.05
           },
           "4.5": {
-            "over": 17.33,
+            "over": 17.34,
             "under": 1.01
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.33,
-            "under": 3.37
+            "over": 1.32,
+            "under": 3.44
           },
           "1.5": {
-            "over": 2.5,
-            "under": 1.54
+            "over": 2.46,
+            "under": 1.55
           },
           "2.5": {
-            "over": 5.89,
+            "over": 5.74,
             "under": 1.14
           },
           "3.5": {
-            "over": 13.3,
+            "over": 13.08,
             "under": 1.03
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 2.64,
-            "draw_over": 4.21,
-            "away_over": 3.73,
-            "home_under": 10.09,
-            "draw_under": 13.45,
-            "away_under": 12.16
+            "home_over": 2.72,
+            "draw_over": 4.12,
+            "away_over": 3.64,
+            "home_under": 10.34,
+            "draw_under": 13.29,
+            "away_under": 12.12
           },
           "2.5": {
-            "home_over": 3.28,
-            "draw_over": 10.47,
-            "away_over": 4.62,
-            "home_under": 5.75,
-            "draw_under": 4.65,
-            "away_under": 7.47
+            "home_over": 3.36,
+            "draw_over": 10.18,
+            "away_over": 4.51,
+            "home_under": 5.91,
+            "draw_under": 4.57,
+            "away_under": 7.4
           },
           "3.5": {
-            "home_over": 5.87,
-            "draw_over": 10.46,
-            "away_over": 8.89,
-            "home_under": 3.24,
-            "draw_under": 4.64,
-            "away_under": 4.21
+            "home_over": 6.04,
+            "draw_over": 10.17,
+            "away_over": 8.61,
+            "home_under": 3.32,
+            "draw_under": 4.57,
+            "away_under": 4.16
           },
           "4.5": {
-            "home_over": 9.69,
-            "draw_over": 48.96,
-            "away_over": 14.42,
-            "home_under": 2.66,
-            "draw_under": 3.46,
-            "away_under": 3.55
+            "home_over": 9.94,
+            "draw_over": 47.29,
+            "away_over": 13.95,
+            "home_under": 2.73,
+            "draw_under": 3.4,
+            "away_under": 3.5
           }
         },
         "dc_btts": {
           "home_draw_yes": 2.17,
-          "home_draw_no": 3.32,
-          "home_away_yes": 2.42,
-          "home_away_no": 2.59,
-          "draw_away_yes": 2.47,
-          "draw_away_no": 4.27
+          "home_draw_no": 3.4,
+          "home_away_yes": 2.43,
+          "home_away_no": 2.62,
+          "draw_away_yes": 2.42,
+          "draw_away_no": 4.21
         },
         "x1x2_btts": {
-          "home_yes": 4.05,
-          "home_no": 4.22,
-          "away_yes": 5.38,
-          "away_no": 5.96,
-          "draw_yes": 4.2,
-          "draw_no": 13.44
+          "home_yes": 4.13,
+          "home_no": 4.36,
+          "away_yes": 5.27,
+          "away_no": 5.86,
+          "draw_yes": 4.11,
+          "draw_no": 13.29
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "HNK Hajduk Split",
         "form": [
@@ -21921,7 +20628,7 @@
           "draw_no": 14.53
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FC Thun",
         "form": [
@@ -22101,143 +20808,143 @@
       "away": "FK Kauno Zalgiris",
       "time": "23:00",
       "odds": {
-        "home": 1.86,
-        "draw": 3.75,
-        "away": 4.64
+        "home": 1.83,
+        "draw": 3.87,
+        "away": 4.65
       },
       "markets": {
         "1x2": {
-          "home": 1.86,
-          "draw": 3.75,
-          "away": 4.64
+          "home": 1.83,
+          "draw": 3.87,
+          "away": 4.65
         },
         "dc": {
           "home_draw": 1.22,
-          "draw_away": 1.95,
-          "home_away": 1.3
+          "draw_away": 1.98,
+          "home_away": 1.29
         },
         "btts": {
-          "yes": 1.75,
-          "no": 2.09
+          "yes": 1.77,
+          "no": 2.06
         },
         "total_goals": {
           "0.5": {
             "over": 1.05,
-            "under": 10.98
+            "under": 11.1
           },
           "1.5": {
-            "over": 1.26,
-            "under": 4.03
+            "over": 1.27,
+            "under": 3.99
           },
           "2.5": {
             "over": 1.82,
             "under": 2.03
           },
           "3.5": {
-            "over": 2.99,
-            "under": 1.42
+            "over": 3.01,
+            "under": 1.41
           },
           "4.5": {
-            "over": 5.7,
-            "under": 1.16
+            "over": 5.74,
+            "under": 1.15
           },
           "5.5": {
-            "over": 11.07,
+            "over": 11.19,
             "under": 1.05
           }
         },
         "home_goals": {
           "0.5": {
             "over": 1.17,
-            "under": 5.06
+            "under": 5.08
           },
           "1.5": {
-            "over": 1.82,
-            "under": 2.0
+            "over": 1.81,
+            "under": 2.01
           },
           "2.5": {
-            "over": 3.5,
+            "over": 3.47,
             "under": 1.31
           },
           "3.5": {
-            "over": 7.58,
+            "over": 7.5,
             "under": 1.09
           },
           "4.5": {
-            "over": 14.71,
+            "over": 14.69,
             "under": 1.02
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.48,
-            "under": 2.66
+            "over": 1.5,
+            "under": 2.62
           },
           "1.5": {
-            "over": 3.29,
-            "under": 1.34
+            "over": 3.34,
+            "under": 1.33
           },
           "2.5": {
-            "over": 8.7,
+            "over": 8.87,
             "under": 1.07
           },
           "3.5": {
-            "over": 17.34,
+            "over": 17.35,
             "under": 1.01
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 2.12,
-            "draw_over": 4.48,
-            "away_over": 5.7,
-            "home_under": 8.42,
-            "draw_under": 12.36,
-            "away_under": 14.42
+            "home_over": 2.08,
+            "draw_over": 4.64,
+            "away_over": 5.76,
+            "home_under": 8.23,
+            "draw_under": 12.6,
+            "away_under": 14.28
           },
           "2.5": {
-            "home_over": 2.66,
-            "draw_over": 12.06,
-            "away_over": 7.18,
-            "home_under": 4.56,
-            "draw_under": 4.57,
-            "away_under": 9.65
+            "home_over": 2.62,
+            "draw_over": 12.64,
+            "away_over": 7.26,
+            "home_under": 4.45,
+            "draw_under": 4.7,
+            "away_under": 9.59
           },
           "3.5": {
-            "home_over": 4.63,
-            "draw_over": 12.05,
-            "away_over": 15.52,
-            "home_under": 2.63,
-            "draw_under": 4.57,
-            "away_under": 5.62
+            "home_over": 4.58,
+            "draw_over": 12.62,
+            "away_over": 15.81,
+            "home_under": 2.58,
+            "draw_under": 4.69,
+            "away_under": 5.61
           },
           "4.5": {
-            "home_over": 7.89,
-            "draw_over": 61.76,
-            "away_over": 25.19,
-            "home_under": 2.14,
-            "draw_under": 3.51,
-            "away_under": 4.89
+            "home_over": 7.83,
+            "draw_over": 65.5,
+            "away_over": 25.74,
+            "home_under": 2.1,
+            "draw_under": 3.61,
+            "away_under": 4.88
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.09,
-          "home_draw_no": 2.59,
-          "home_away_yes": 2.58,
-          "home_away_no": 2.37,
-          "draw_away_yes": 3.01,
-          "draw_away_no": 5.16
+          "home_draw_yes": 2.12,
+          "home_draw_no": 2.55,
+          "home_away_yes": 2.57,
+          "home_away_no": 2.33,
+          "draw_away_yes": 3.09,
+          "draw_away_no": 5.19
         },
         "x1x2_btts": {
-          "home_yes": 3.56,
-          "home_no": 3.12,
-          "away_yes": 8.04,
-          "away_no": 8.29,
-          "draw_yes": 4.48,
-          "draw_no": 12.39
+          "home_yes": 3.53,
+          "home_no": 3.05,
+          "away_yes": 8.12,
+          "away_no": 8.26,
+          "draw_yes": 4.65,
+          "draw_no": 12.63
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "KF Egnatia Rrogozhine",
         "form": [
@@ -22545,7 +21252,7 @@
           "draw_no": 18.65
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Leicester City",
         "form": [
@@ -22869,7 +21576,7 @@
           "draw_no": 17.74
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Brighton & Hove Albion",
         "form": [
@@ -23049,37 +21756,37 @@
       "away": "Sparta Prague",
       "time": "23:00",
       "odds": {
-        "home": 2.11,
-        "draw": 3.95,
-        "away": 3.41
+        "home": 2.07,
+        "draw": 3.98,
+        "away": 3.5
       },
       "markets": {
         "1x2": {
-          "home": 2.11,
-          "draw": 3.95,
-          "away": 3.41
+          "home": 2.07,
+          "draw": 3.98,
+          "away": 3.5
         },
         "dc": {
-          "home_draw": 1.34,
-          "draw_away": 1.74,
+          "home_draw": 1.33,
+          "draw_away": 1.77,
           "home_away": 1.28
         },
         "btts": {
           "yes": 1.51,
-          "no": 2.57
+          "no": 2.56
         },
         "total_goals": {
           "0.5": {
             "over": 1.03,
-            "under": 14.44
+            "under": 14.45
           },
           "1.5": {
             "over": 1.18,
             "under": 5.24
           },
           "2.5": {
-            "over": 1.57,
-            "under": 2.49
+            "over": 1.56,
+            "under": 2.5
           },
           "3.5": {
             "over": 2.36,
@@ -23097,95 +21804,95 @@
         "home_goals": {
           "0.5": {
             "over": 1.16,
-            "under": 5.3
+            "under": 5.39
           },
           "1.5": {
-            "over": 1.76,
-            "under": 2.07
+            "over": 1.74,
+            "under": 2.1
           },
           "2.5": {
-            "over": 3.34,
-            "under": 1.33
+            "over": 3.27,
+            "under": 1.34
           },
           "3.5": {
-            "over": 7.16,
+            "over": 6.99,
             "under": 1.1
           },
           "4.5": {
-            "over": 14.22,
+            "over": 13.98,
             "under": 1.02
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.29,
-            "under": 3.65
+            "over": 1.3,
+            "under": 3.58
           },
           "1.5": {
-            "over": 2.32,
-            "under": 1.61
+            "over": 2.36,
+            "under": 1.6
           },
           "2.5": {
-            "over": 5.26,
+            "over": 5.39,
             "under": 1.16
           },
           "3.5": {
-            "over": 12.08,
+            "over": 12.42,
             "under": 1.03
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 2.27,
-            "draw_over": 4.27,
-            "away_over": 3.76,
-            "home_under": 12.02,
-            "draw_under": 18.5,
-            "away_under": 15.75
+            "home_over": 2.23,
+            "draw_over": 4.31,
+            "away_over": 3.88,
+            "home_under": 11.84,
+            "draw_under": 18.54,
+            "away_under": 15.96
           },
           "2.5": {
-            "home_over": 2.71,
-            "draw_over": 9.18,
-            "away_over": 4.5,
-            "home_under": 6.42,
-            "draw_under": 5.61,
-            "away_under": 9.46
+            "home_over": 2.65,
+            "draw_over": 9.28,
+            "away_over": 4.64,
+            "home_under": 6.3,
+            "draw_under": 5.64,
+            "away_under": 9.65
           },
           "3.5": {
-            "home_over": 4.37,
-            "draw_over": 9.21,
-            "away_over": 7.98,
-            "home_under": 3.36,
-            "draw_under": 5.63,
-            "away_under": 4.95
+            "home_over": 4.27,
+            "draw_over": 9.32,
+            "away_over": 8.28,
+            "home_under": 3.3,
+            "draw_under": 5.66,
+            "away_under": 5.06
           },
           "4.5": {
-            "home_over": 6.74,
-            "draw_over": 35.81,
-            "away_over": 12.1,
-            "home_under": 2.64,
-            "draw_under": 3.89,
-            "away_under": 4.07
+            "home_over": 6.58,
+            "draw_over": 36.37,
+            "away_over": 12.55,
+            "home_under": 2.59,
+            "draw_under": 3.92,
+            "away_under": 4.17
           }
         },
         "dc_btts": {
-          "home_draw_yes": 1.98,
-          "home_draw_no": 3.6,
-          "home_away_yes": 2.12,
-          "home_away_no": 2.83,
-          "draw_away_yes": 2.45,
-          "draw_away_no": 5.43
+          "home_draw_yes": 1.97,
+          "home_draw_no": 3.53,
+          "home_away_yes": 2.13,
+          "home_away_no": 2.81,
+          "draw_away_yes": 2.49,
+          "draw_away_no": 5.54
         },
         "x1x2_btts": {
-          "home_yes": 3.34,
-          "home_no": 4.31,
-          "away_yes": 5.13,
-          "away_no": 7.35,
-          "draw_yes": 4.29,
-          "draw_no": 18.57
+          "home_yes": 3.28,
+          "home_no": 4.19,
+          "away_yes": 5.27,
+          "away_no": 7.55,
+          "draw_yes": 4.33,
+          "draw_no": 18.63
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "FC Salzburg",
         "form": [
@@ -23365,19 +22072,19 @@
       "away": "Union Saint-Gilloise",
       "time": "23:00",
       "odds": {
-        "home": 2.44,
-        "draw": 3.54,
-        "away": 3.05
+        "home": 2.51,
+        "draw": 3.52,
+        "away": 2.97
       },
       "markets": {
         "1x2": {
-          "home": 2.44,
-          "draw": 3.54,
-          "away": 3.05
+          "home": 2.51,
+          "draw": 3.52,
+          "away": 2.97
         },
         "dc": {
-          "home_draw": 1.4,
-          "draw_away": 1.58,
+          "home_draw": 1.42,
+          "draw_away": 1.55,
           "home_away": 1.33
         },
         "btts": {
@@ -23387,11 +22094,11 @@
         "total_goals": {
           "0.5": {
             "over": 1.06,
-            "under": 10.63
+            "under": 10.62
           },
           "1.5": {
             "over": 1.28,
-            "under": 3.84
+            "under": 3.85
           },
           "2.5": {
             "over": 1.87,
@@ -23402,102 +22109,102 @@
             "under": 1.39
           },
           "4.5": {
-            "over": 6.07,
+            "over": 6.06,
             "under": 1.14
           },
           "5.5": {
-            "over": 11.79,
+            "over": 11.78,
             "under": 1.05
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.26,
-            "under": 3.89
+            "over": 1.27,
+            "under": 3.82
           },
           "1.5": {
-            "over": 2.2,
-            "under": 1.68
+            "over": 2.24,
+            "under": 1.66
           },
           "2.5": {
-            "over": 4.81,
-            "under": 1.19
+            "over": 4.95,
+            "under": 1.18
           },
           "3.5": {
-            "over": 11.07,
+            "over": 11.34,
             "under": 1.04
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.34,
-            "under": 3.3
+            "over": 1.33,
+            "under": 3.37
           },
           "1.5": {
-            "over": 2.56,
-            "under": 1.52
+            "over": 2.51,
+            "under": 1.53
           },
           "2.5": {
-            "over": 6.1,
+            "over": 5.93,
             "under": 1.13
           },
           "3.5": {
-            "over": 13.76,
+            "over": 13.53,
             "under": 1.02
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 2.85,
-            "draw_over": 4.24,
-            "away_over": 3.66,
-            "home_under": 9.52,
-            "draw_under": 12.02,
-            "away_under": 10.9
+            "home_over": 2.93,
+            "draw_over": 4.22,
+            "away_over": 3.54,
+            "home_under": 9.68,
+            "draw_under": 12.0,
+            "away_under": 10.74
           },
           "2.5": {
-            "home_over": 3.6,
-            "draw_over": 11.26,
-            "away_over": 4.61,
-            "home_under": 5.57,
-            "draw_under": 4.38,
-            "away_under": 6.74
+            "home_over": 3.7,
+            "draw_over": 11.17,
+            "away_over": 4.47,
+            "home_under": 5.71,
+            "draw_under": 4.36,
+            "away_under": 6.59
           },
           "3.5": {
-            "home_over": 6.76,
-            "draw_over": 11.23,
-            "away_over": 9.16,
-            "home_under": 3.23,
-            "draw_under": 4.37,
-            "away_under": 3.91
+            "home_over": 6.99,
+            "draw_over": 11.14,
+            "away_over": 8.8,
+            "home_under": 3.31,
+            "draw_under": 4.35,
+            "away_under": 3.82
           },
           "4.5": {
-            "home_over": 11.47,
-            "draw_over": 56.9,
-            "away_over": 15.32,
-            "home_under": 2.7,
-            "draw_under": 3.34,
-            "away_under": 3.33
+            "home_over": 11.83,
+            "draw_over": 56.3,
+            "away_over": 14.75,
+            "home_under": 2.77,
+            "draw_under": 3.33,
+            "away_under": 3.24
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.27,
-          "home_draw_no": 3.25,
+          "home_draw_yes": 2.29,
+          "home_draw_no": 3.32,
           "home_away_yes": 2.55,
-          "home_away_no": 2.49,
-          "draw_away_yes": 2.49,
-          "draw_away_no": 3.87
+          "home_away_no": 2.5,
+          "draw_away_yes": 2.46,
+          "draw_away_no": 3.79
         },
         "x1x2_btts": {
-          "home_yes": 4.43,
-          "home_no": 4.24,
-          "away_yes": 5.43,
-          "away_no": 5.42,
-          "draw_yes": 4.24,
-          "draw_no": 11.98
+          "home_yes": 4.53,
+          "home_no": 4.37,
+          "away_yes": 5.29,
+          "away_no": 5.26,
+          "draw_yes": 4.21,
+          "draw_no": 11.97
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Olympique Lyon",
         "form": [
@@ -23739,7 +22446,7 @@
           "draw_no": 13.75
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "KKS Lech Poznan",
         "form": [
@@ -24051,7 +22758,7 @@
           "draw_no": 33.75
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Real Sociedad San Sebastian",
         "form": [
@@ -24231,19 +22938,19 @@
       "away": "FC Twente Enschede",
       "time": "23:00",
       "odds": {
-        "home": 3.46,
+        "home": 3.34,
         "draw": 3.73,
-        "away": 2.16
+        "away": 2.21
       },
       "markets": {
         "1x2": {
-          "home": 3.46,
+          "home": 3.34,
           "draw": 3.73,
-          "away": 2.16
+          "away": 2.21
         },
         "dc": {
-          "home_draw": 1.71,
-          "draw_away": 1.33,
+          "home_draw": 1.68,
+          "draw_away": 1.35,
           "home_away": 1.31
         },
         "btts": {
@@ -24264,7 +22971,7 @@
             "under": 2.28
           },
           "3.5": {
-            "over": 2.58,
+            "over": 2.59,
             "under": 1.53
           },
           "4.5": {
@@ -24272,102 +22979,102 @@
             "under": 1.21
           },
           "5.5": {
-            "over": 8.86,
+            "over": 8.9,
             "under": 1.08
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.32,
-            "under": 3.43
+            "over": 1.31,
+            "under": 3.5
           },
           "1.5": {
-            "over": 2.47,
-            "under": 1.55
+            "over": 2.42,
+            "under": 1.57
           },
           "2.5": {
-            "over": 5.77,
-            "under": 1.14
+            "over": 5.6,
+            "under": 1.15
           },
           "3.5": {
-            "over": 13.1,
+            "over": 12.76,
             "under": 1.03
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.18,
-            "under": 4.89
+            "over": 1.19,
+            "under": 4.79
           },
           "1.5": {
-            "over": 1.86,
-            "under": 1.95
+            "over": 1.89,
+            "under": 1.92
           },
           "2.5": {
-            "over": 3.65,
-            "under": 1.29
+            "over": 3.74,
+            "under": 1.28
           },
           "3.5": {
-            "over": 8.04,
+            "over": 8.25,
             "under": 1.08
           },
           "4.5": {
-            "over": 15.56,
+            "over": 15.59,
             "under": 1.01
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 3.93,
+            "home_over": 3.79,
             "draw_over": 4.17,
-            "away_over": 2.38,
-            "home_under": 14.29,
-            "draw_under": 15.54,
-            "away_under": 10.92
+            "away_over": 2.44,
+            "home_under": 14.0,
+            "draw_under": 15.59,
+            "away_under": 11.04
           },
           "2.5": {
-            "home_over": 4.78,
-            "draw_over": 9.6,
-            "away_over": 2.89,
-            "home_under": 8.75,
+            "home_over": 4.61,
+            "draw_over": 9.59,
+            "away_over": 2.96,
+            "home_under": 8.51,
             "draw_under": 5.03,
-            "away_under": 5.97
+            "away_under": 6.07
           },
           "3.5": {
-            "home_over": 8.88,
-            "draw_over": 9.62,
-            "away_over": 4.87,
-            "home_under": 4.75,
-            "draw_under": 5.03,
-            "away_under": 3.24
+            "home_over": 8.5,
+            "draw_over": 9.6,
+            "away_over": 5.01,
+            "home_under": 4.62,
+            "draw_under": 5.04,
+            "away_under": 3.29
           },
           "4.5": {
-            "home_over": 13.86,
-            "draw_over": 40.91,
-            "away_over": 7.76,
-            "home_under": 3.96,
-            "draw_under": 3.61,
-            "away_under": 2.59
+            "home_over": 13.29,
+            "draw_over": 40.71,
+            "away_over": 7.97,
+            "home_under": 3.84,
+            "draw_under": 3.62,
+            "away_under": 2.65
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.48,
-          "home_draw_no": 4.96,
-          "home_away_yes": 2.28,
-          "home_away_no": 2.71,
-          "draw_away_yes": 2.04,
-          "draw_away_no": 3.38
+          "home_draw_yes": 2.45,
+          "home_draw_no": 4.85,
+          "home_away_yes": 2.27,
+          "home_away_no": 2.72,
+          "draw_away_yes": 2.05,
+          "draw_away_no": 3.45
         },
         "x1x2_btts": {
-          "home_yes": 5.47,
-          "home_no": 6.94,
-          "away_yes": 3.59,
-          "away_no": 4.15,
-          "draw_yes": 4.18,
-          "draw_no": 15.57
+          "home_yes": 5.29,
+          "home_no": 6.71,
+          "away_yes": 3.66,
+          "away_no": 4.26,
+          "draw_yes": 4.17,
+          "draw_no": 15.62
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AGF Aarhus",
         "form": [
@@ -24547,139 +23254,139 @@
       "away": "Pafos FC",
       "time": "23:00",
       "odds": {
-        "home": 2.58,
-        "draw": 3.52,
-        "away": 2.88
+        "home": 2.54,
+        "draw": 3.46,
+        "away": 2.97
       },
       "markets": {
         "1x2": {
-          "home": 2.58,
-          "draw": 3.52,
-          "away": 2.88
+          "home": 2.54,
+          "draw": 3.46,
+          "away": 2.97
         },
         "dc": {
-          "home_draw": 1.44,
-          "draw_away": 1.53,
-          "home_away": 1.33
+          "home_draw": 1.42,
+          "draw_away": 1.54,
+          "home_away": 1.34
         },
         "btts": {
-          "yes": 1.76,
-          "no": 2.08
+          "yes": 1.75,
+          "no": 2.09
         },
         "total_goals": {
           "0.5": {
             "over": 1.06,
-            "under": 10.07
+            "under": 9.98
           },
           "1.5": {
             "over": 1.31,
-            "under": 3.59
+            "under": 3.61
           },
           "2.5": {
             "over": 1.96,
             "under": 1.89
           },
           "3.5": {
-            "over": 3.36,
+            "over": 3.35,
             "under": 1.35
           },
           "4.5": {
-            "over": 6.64,
+            "over": 6.63,
             "under": 1.12
           },
           "5.5": {
-            "over": 12.98,
+            "over": 12.96,
             "under": 1.04
           }
         },
         "home_goals": {
           "0.5": {
-            "over": 1.3,
-            "under": 3.56
+            "over": 1.29,
+            "under": 3.64
           },
           "1.5": {
-            "over": 2.38,
-            "under": 1.59
+            "over": 2.34,
+            "under": 1.61
           },
           "2.5": {
-            "over": 5.4,
+            "over": 5.28,
             "under": 1.16
           },
           "3.5": {
-            "over": 12.41,
+            "over": 12.08,
             "under": 1.03
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.34,
-            "under": 3.29
+            "over": 1.35,
+            "under": 3.24
           },
           "1.5": {
-            "over": 2.57,
-            "under": 1.51
+            "over": 2.61,
+            "under": 1.5
           },
           "2.5": {
-            "over": 6.1,
-            "under": 1.13
+            "over": 6.28,
+            "under": 1.12
           },
           "3.5": {
-            "over": 13.76,
+            "over": 14.2,
             "under": 1.02
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 3.09,
-            "draw_over": 4.34,
-            "away_over": 3.5,
-            "home_under": 9.17,
-            "draw_under": 11.13,
-            "away_under": 9.82
+            "home_over": 3.03,
+            "draw_over": 4.26,
+            "away_over": 3.63,
+            "home_under": 9.14,
+            "draw_under": 11.0,
+            "away_under": 10.09
           },
           "2.5": {
-            "home_over": 3.96,
-            "draw_over": 12.15,
-            "away_over": 4.48,
-            "home_under": 5.52,
-            "draw_under": 4.23,
-            "away_under": 6.07
+            "home_over": 3.87,
+            "draw_over": 11.91,
+            "away_over": 4.64,
+            "home_under": 5.46,
+            "draw_under": 4.17,
+            "away_under": 6.27
           },
           "3.5": {
-            "home_over": 7.8,
-            "draw_over": 12.1,
-            "away_over": 9.08,
-            "home_under": 3.28,
-            "draw_under": 4.22,
-            "away_under": 3.61
+            "home_over": 7.57,
+            "draw_over": 11.87,
+            "away_over": 9.44,
+            "home_under": 3.24,
+            "draw_under": 4.16,
+            "away_under": 3.72
           },
           "4.5": {
-            "home_over": 13.53,
-            "draw_over": 65.5,
-            "away_over": 15.64,
-            "home_under": 2.78,
-            "draw_under": 3.3,
-            "away_under": 3.08
+            "home_over": 13.12,
+            "draw_over": 64.0,
+            "away_over": 16.2,
+            "home_under": 2.74,
+            "draw_under": 3.25,
+            "away_under": 3.18
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.4,
-          "home_draw_no": 3.23,
-          "home_away_yes": 2.66,
-          "home_away_no": 2.41,
+          "home_draw_yes": 2.36,
+          "home_draw_no": 3.18,
+          "home_away_yes": 2.67,
+          "home_away_no": 2.43,
           "draw_away_yes": 2.51,
-          "draw_away_no": 3.52
+          "draw_away_no": 3.6
         },
         "x1x2_btts": {
-          "home_yes": 4.84,
-          "home_no": 4.33,
-          "away_yes": 5.36,
-          "away_no": 4.89,
-          "draw_yes": 4.32,
-          "draw_no": 11.09
+          "home_yes": 4.76,
+          "home_no": 4.26,
+          "away_yes": 5.51,
+          "away_no": 5.07,
+          "draw_yes": 4.25,
+          "draw_no": 10.96
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Mjallby AIF",
         "form": [
@@ -24859,20 +23566,20 @@
       "away": "OFI Crete",
       "time": "23:00",
       "odds": {
-        "home": 1.15,
-        "draw": 10.7,
-        "away": 17.93
+        "home": 1.14,
+        "draw": 10.96,
+        "away": 18.65
       },
       "markets": {
         "1x2": {
-          "home": 1.15,
-          "draw": 10.7,
-          "away": 17.93
+          "home": 1.14,
+          "draw": 10.96,
+          "away": 18.65
         },
         "dc": {
           "home_draw": 1.03,
-          "draw_away": 5.07,
-          "home_away": 1.07
+          "draw_away": 5.19,
+          "home_away": 1.06
         },
         "btts": {
           "yes": 1.95,
@@ -24881,121 +23588,121 @@
         "total_goals": {
           "0.5": {
             "over": 1.01,
-            "under": 20.68
+            "under": 20.7
           },
           "1.5": {
             "over": 1.08,
-            "under": 8.53
+            "under": 8.73
           },
           "2.5": {
             "over": 1.28,
-            "under": 3.82
+            "under": 3.9
           },
           "3.5": {
-            "over": 1.72,
-            "under": 2.18
+            "over": 1.7,
+            "under": 2.22
           },
           "4.5": {
-            "over": 2.58,
-            "under": 1.53
+            "over": 2.53,
+            "under": 1.55
           },
           "5.5": {
-            "over": 4.31,
-            "under": 1.24
+            "over": 4.19,
+            "under": 1.25
           },
           "6.5": {
-            "over": 7.69,
+            "over": 7.46,
             "under": 1.1
           }
         },
         "home_goals": {
           "1.5": {
-            "over": 1.16,
-            "under": 5.28
+            "over": 1.15,
+            "under": 5.44
           },
           "2.5": {
-            "over": 1.52,
-            "under": 2.55
+            "over": 1.5,
+            "under": 2.61
           },
           "3.5": {
-            "over": 2.29,
-            "under": 1.63
+            "over": 2.24,
+            "under": 1.66
           },
           "4.5": {
-            "over": 3.91,
-            "under": 1.26
+            "over": 3.78,
+            "under": 1.27
           },
           "5.5": {
-            "over": 7.15,
+            "over": 6.9,
             "under": 1.1
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.87,
-            "under": 1.94
+            "over": 1.88,
+            "under": 1.93
           },
           "1.5": {
-            "over": 5.34,
+            "over": 5.4,
             "under": 1.16
           },
           "2.5": {
-            "over": 14.47,
+            "over": 14.7,
             "under": 1.02
           }
         },
         "result_total": {
           "1.5": {
             "home_over": 1.17,
-            "draw_over": 9.91,
-            "away_over": 19.41,
-            "home_under": 11.45,
-            "draw_under": 34.09,
-            "away_under": 50.7
+            "draw_over": 10.06,
+            "away_over": 20.11,
+            "home_under": 11.61,
+            "draw_under": 34.71,
+            "away_under": 52.66
           },
           "2.5": {
-            "home_over": 1.33,
-            "draw_over": 24.74,
-            "away_over": 24.62,
-            "home_under": 4.92,
-            "draw_under": 12.65,
-            "away_under": 41.09
+            "home_over": 1.31,
+            "draw_over": 25.21,
+            "away_over": 25.66,
+            "home_under": 4.98,
+            "draw_under": 12.99,
+            "away_under": 43.12
           },
           "3.5": {
-            "home_over": 1.75,
-            "draw_over": 26.13,
-            "away_over": 57.59,
-            "home_under": 2.54,
-            "draw_under": 13.34,
-            "away_under": 22.68
+            "home_over": 1.72,
+            "draw_over": 26.71,
+            "away_over": 60.3,
+            "home_under": 2.56,
+            "draw_under": 13.74,
+            "away_under": 23.81
           },
           "4.5": {
-            "home_over": 2.49,
+            "home_over": 2.43,
             "draw_over": 100.0,
-            "away_over": 80.9,
-            "home_under": 1.77,
-            "draw_under": 9.65,
-            "away_under": 20.39
+            "away_over": 84.4,
+            "home_under": 1.78,
+            "draw_under": 9.94,
+            "away_under": 21.44
           }
         },
         "dc_btts": {
           "home_draw_yes": 1.99,
-          "home_draw_no": 1.87,
+          "home_draw_no": 1.86,
           "home_away_yes": 2.17,
-          "home_away_no": 1.87,
-          "draw_away_yes": 8.45,
-          "draw_away_no": 20.98
+          "home_away_no": 1.86,
+          "draw_away_yes": 8.73,
+          "draw_away_no": 21.9
         },
         "x1x2_btts": {
-          "home_yes": 2.25,
-          "home_no": 1.89,
-          "away_yes": 26.95,
-          "away_no": 39.92,
-          "draw_yes": 11.28,
-          "draw_no": 39.17
+          "home_yes": 2.24,
+          "home_no": 1.87,
+          "away_yes": 28.17,
+          "away_no": 42.11,
+          "draw_yes": 11.59,
+          "draw_no": 40.36
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "SL Benfica",
         "form": [
@@ -25307,7 +24014,7 @@
           "draw_no": 11.91
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "PFC Levski Sofia",
         "form": [
@@ -25487,29 +24194,29 @@
       "away": "Besiktas Istanbul",
       "time": "23:00",
       "odds": {
-        "home": 1.49,
-        "draw": 5.35,
-        "away": 6.15
+        "home": 1.51,
+        "draw": 5.25,
+        "away": 5.95
       },
       "markets": {
         "1x2": {
-          "home": 1.49,
-          "draw": 5.35,
-          "away": 6.15
+          "home": 1.51,
+          "draw": 5.25,
+          "away": 5.95
         },
         "dc": {
-          "home_draw": 1.15,
-          "draw_away": 2.59,
-          "home_away": 1.18
+          "home_draw": 1.16,
+          "draw_away": 2.53,
+          "home_away": 1.19
         },
         "btts": {
-          "yes": 1.57,
-          "no": 2.41
+          "yes": 1.56,
+          "no": 2.44
         },
         "total_goals": {
           "0.5": {
             "over": 1.02,
-            "under": 17.23
+            "under": 17.22
           },
           "1.5": {
             "over": 1.13,
@@ -25517,14 +24224,14 @@
           },
           "2.5": {
             "over": 1.42,
-            "under": 2.97
+            "under": 2.96
           },
           "3.5": {
             "over": 2.04,
             "under": 1.82
           },
           "4.5": {
-            "over": 3.32,
+            "over": 3.33,
             "under": 1.35
           },
           "5.5": {
@@ -25534,96 +24241,96 @@
         },
         "home_goals": {
           "0.5": {
-            "over": 1.07,
-            "under": 8.41
+            "over": 1.08,
+            "under": 8.25
           },
           "1.5": {
-            "over": 1.39,
-            "under": 3.03
+            "over": 1.4,
+            "under": 2.98
           },
           "2.5": {
-            "over": 2.17,
-            "under": 1.7
+            "over": 2.2,
+            "under": 1.68
           },
           "3.5": {
-            "over": 3.96,
+            "over": 4.02,
             "under": 1.25
           },
           "4.5": {
-            "over": 7.87,
+            "over": 8.04,
             "under": 1.08
           }
         },
         "away_goals": {
           "0.5": {
-            "over": 1.44,
-            "under": 2.8
+            "over": 1.43,
+            "under": 2.85
           },
           "1.5": {
-            "over": 3.04,
-            "under": 1.39
+            "over": 2.97,
+            "under": 1.4
           },
           "2.5": {
-            "over": 7.73,
+            "over": 7.54,
             "under": 1.09
           },
           "3.5": {
-            "over": 16.24,
+            "over": 16.22,
             "under": 1.01
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 1.56,
-            "draw_over": 5.48,
-            "away_over": 6.68,
-            "home_under": 11.59,
-            "draw_under": 24.96,
-            "away_under": 25.22
+            "home_over": 1.58,
+            "draw_over": 5.38,
+            "away_over": 6.45,
+            "home_under": 11.74,
+            "draw_under": 24.92,
+            "away_under": 24.88
           },
           "2.5": {
-            "home_over": 1.81,
-            "draw_over": 11.57,
-            "away_over": 7.96,
-            "home_under": 5.47,
-            "draw_under": 7.55,
-            "away_under": 16.74
+            "home_over": 1.83,
+            "draw_over": 11.28,
+            "away_over": 7.67,
+            "home_under": 5.56,
+            "draw_under": 7.49,
+            "away_under": 16.39
           },
           "3.5": {
-            "home_over": 2.61,
-            "draw_over": 11.75,
-            "away_over": 15.06,
-            "home_under": 2.78,
-            "draw_under": 7.67,
-            "away_under": 8.59
+            "home_over": 2.65,
+            "draw_over": 11.44,
+            "away_over": 14.37,
+            "home_under": 2.82,
+            "draw_under": 7.59,
+            "away_under": 8.38
           },
           "4.5": {
-            "home_over": 3.89,
-            "draw_over": 43.94,
-            "away_over": 21.71,
-            "home_under": 2.07,
-            "draw_under": 5.2,
-            "away_under": 7.25
+            "home_over": 3.94,
+            "draw_over": 42.45,
+            "away_over": 20.73,
+            "home_under": 2.09,
+            "draw_under": 5.13,
+            "away_under": 7.06
           }
         },
         "dc_btts": {
-          "home_draw_yes": 1.81,
-          "home_draw_no": 2.71,
-          "home_away_yes": 2.01,
-          "home_away_no": 2.53,
-          "draw_away_yes": 3.58,
-          "draw_away_no": 9.52
+          "home_draw_yes": 1.8,
+          "home_draw_no": 2.77,
+          "home_away_yes": 2.0,
+          "home_away_no": 2.56,
+          "draw_away_yes": 3.48,
+          "draw_away_no": 9.33
         },
         "x1x2_btts": {
-          "home_yes": 2.46,
-          "home_no": 2.93,
-          "away_yes": 8.69,
-          "away_no": 14.27,
-          "draw_yes": 5.62,
-          "draw_no": 25.7
+          "home_yes": 2.47,
+          "home_no": 3.0,
+          "away_yes": 8.38,
+          "away_no": 13.88,
+          "draw_yes": 5.51,
+          "draw_no": 25.6
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "Bayer Leverkusen",
         "form": [
@@ -25803,29 +24510,29 @@
       "away": "Ajax Amsterdam",
       "time": "23:00",
       "odds": {
-        "home": 3.48,
-        "draw": 3.84,
-        "away": 2.12
+        "home": 3.56,
+        "draw": 3.9,
+        "away": 2.07
       },
       "markets": {
         "1x2": {
-          "home": 3.48,
-          "draw": 3.84,
-          "away": 2.12
+          "home": 3.56,
+          "draw": 3.9,
+          "away": 2.07
         },
         "dc": {
-          "home_draw": 1.74,
-          "draw_away": 1.33,
+          "home_draw": 1.77,
+          "draw_away": 1.32,
           "home_away": 1.29
         },
         "btts": {
           "yes": 1.51,
-          "no": 2.59
+          "no": 2.56
         },
         "total_goals": {
           "0.5": {
             "over": 1.03,
-            "under": 14.08
+            "under": 14.25
           },
           "1.5": {
             "over": 1.18,
@@ -25850,96 +24557,96 @@
         },
         "home_goals": {
           "0.5": {
-            "over": 1.29,
-            "under": 3.64
+            "over": 1.3,
+            "under": 3.57
           },
           "1.5": {
-            "over": 2.34,
-            "under": 1.61
+            "over": 2.38,
+            "under": 1.59
           },
           "2.5": {
-            "over": 5.33,
-            "under": 1.16
+            "over": 5.46,
+            "under": 1.15
           },
           "3.5": {
-            "over": 12.24,
+            "over": 12.57,
             "under": 1.03
           }
         },
         "away_goals": {
           "0.5": {
             "over": 1.16,
-            "under": 5.33
+            "under": 5.4
           },
           "1.5": {
-            "over": 1.76,
-            "under": 2.07
+            "over": 1.74,
+            "under": 2.1
           },
           "2.5": {
-            "over": 3.33,
-            "under": 1.33
+            "over": 3.27,
+            "under": 1.34
           },
           "3.5": {
-            "over": 7.15,
+            "over": 6.99,
             "under": 1.1
           },
           "4.5": {
-            "over": 14.21,
+            "over": 13.97,
             "under": 1.02
           }
         },
         "result_total": {
           "1.5": {
-            "home_over": 3.84,
-            "draw_over": 4.17,
-            "away_over": 2.28,
-            "home_under": 15.99,
-            "draw_under": 18.0,
-            "away_under": 12.08
+            "home_over": 3.94,
+            "draw_over": 4.22,
+            "away_over": 2.23,
+            "home_under": 16.17,
+            "draw_under": 18.13,
+            "away_under": 11.9
           },
           "2.5": {
-            "home_over": 4.6,
-            "draw_over": 8.95,
-            "away_over": 2.71,
-            "home_under": 9.62,
-            "draw_under": 5.46,
-            "away_under": 6.43
+            "home_over": 4.72,
+            "draw_over": 9.1,
+            "away_over": 2.66,
+            "home_under": 9.78,
+            "draw_under": 5.52,
+            "away_under": 6.31
           },
           "3.5": {
-            "home_over": 8.18,
-            "draw_over": 8.98,
-            "away_over": 4.38,
-            "home_under": 5.04,
-            "draw_under": 5.48,
-            "away_under": 3.37
+            "home_over": 8.44,
+            "draw_over": 9.13,
+            "away_over": 4.27,
+            "home_under": 5.13,
+            "draw_under": 5.54,
+            "away_under": 3.31
           },
           "4.5": {
-            "home_over": 12.39,
-            "draw_over": 34.96,
-            "away_over": 6.75,
-            "home_under": 4.14,
-            "draw_under": 3.79,
-            "away_under": 2.65
+            "home_over": 12.78,
+            "draw_over": 35.64,
+            "away_over": 6.6,
+            "home_under": 4.23,
+            "draw_under": 3.84,
+            "away_under": 2.6
           }
         },
         "dc_btts": {
-          "home_draw_yes": 2.43,
-          "home_draw_no": 5.46,
+          "home_draw_yes": 2.48,
+          "home_draw_no": 5.57,
           "home_away_yes": 2.14,
-          "home_away_no": 2.85,
-          "draw_away_yes": 1.96,
-          "draw_away_no": 3.58
+          "home_away_no": 2.83,
+          "draw_away_yes": 1.95,
+          "draw_away_no": 3.51
         },
         "x1x2_btts": {
-          "home_yes": 5.23,
-          "home_no": 7.5,
-          "away_yes": 3.35,
-          "away_no": 4.3,
-          "draw_yes": 4.18,
-          "draw_no": 18.07
+          "home_yes": 5.35,
+          "home_no": 7.67,
+          "away_yes": 3.3,
+          "away_no": 4.19,
+          "draw_yes": 4.24,
+          "draw_no": 18.21
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "St. Truidense VV",
         "form": [
@@ -26251,7 +24958,7 @@
           "draw_no": 27.45
         }
       },
-      "odds_captured_at": "2026-12-10T00:00:18.301694+03:00",
+      "odds_captured_at": "2026-12-10T03:00:26.632520+03:00",
       "home_stats": {
         "name": "AFC Bournemouth",
         "form": [
